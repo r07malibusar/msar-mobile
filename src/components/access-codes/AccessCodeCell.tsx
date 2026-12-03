@@ -4,7 +4,7 @@ import colors from '@styles/colors';
 import { elements } from '@styles/elements';
 import * as Clipboard from 'expo-clipboard';
 import { router } from 'expo-router';
-import React, { memo, useState } from 'react';
+import { memo, useState } from 'react';
 import { Alert, Linking, Platform, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import Toast from 'react-native-root-toast';
 import ModalFade from '@/components/modals/common/ModalFade';

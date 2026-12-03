@@ -1,6 +1,5 @@
 import type { ImageRequireSource } from 'react-native';
 import colors from '@styles/colors';
-import React from 'react';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 interface InformationFieldProps {

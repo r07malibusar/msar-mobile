@@ -1,6 +1,5 @@
 import type { ImageRequireSource } from 'react-native';
 import { elements } from '@styles/elements';
-import React from 'react';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 interface SmallButtonProps {

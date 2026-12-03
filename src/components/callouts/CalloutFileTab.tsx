@@ -5,7 +5,6 @@ import * as Sentry from '@sentry/react-native';
 import { elements } from '@styles/elements';
 import * as DocumentPicker from 'expo-document-picker';
 import * as ImagePicker from 'expo-image-picker';
-import React from 'react';
 import { FlatList, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import msarEventEmitter from 'utility/msarEventEmitter';
 import useAuth from '@/hooks/useAuth';

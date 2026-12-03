@@ -3,7 +3,7 @@ import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { fromDateId } from '@marceloterreiro/flash-calendar';
 import { elements } from '@styles/elements';
 import { useStore } from '@tanstack/react-form';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import DateTimePickerModal from 'react-native-modal-datetime-picker';
 import { useFieldContext } from '@/hooks/formContext';

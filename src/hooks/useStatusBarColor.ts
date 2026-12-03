@@ -1,8 +1,14 @@
 import { useEffect } from 'react';
-import { StatusBar } from 'react-native';
+import { Platform, StatusBar } from 'react-native';
+import colors from '@/styles/colors';
 
 export default function useStatusBarColor(): void {
   useEffect(() => {
-    StatusBar.setBarStyle('light-content');
+    if (Platform.OS === 'ios') {
+      StatusBar.setBarStyle('light-content');
+    }
+    else if (Platform.OS === 'android') {
+      (StatusBar as any).setBackgroundColor(colors.primaryBg);
+    }
   }, []);
 }

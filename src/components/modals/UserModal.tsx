@@ -1,6 +1,5 @@
 import type { user_detail } from '@/types/user';
 import colors from '@styles/colors';
-import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import InformationField from '@/components/fields/InformationField';
 import InformationPhoneField from '@/components/fields/InformationPhoneField';

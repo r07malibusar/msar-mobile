@@ -2,7 +2,7 @@ import type { Api } from '@/remote/api';
 import messaging from '@react-native-firebase/messaging';
 import * as Sentry from '@sentry/react-native';
 
-async function getPushToken() {
+async function getPushToken(): Promise<string> {
   try {
     return await messaging().getToken();
   }
@@ -22,24 +22,39 @@ export async function updatePushToken(api: Api) {
     console.log('registered', token);
     api.apiUpdateDeviceId(token);
   }
-  else {
-    // eslint-disable-next-line no-alert
-    alert('Failed to get push token');
-  }
 }
 
 export async function sendPushToken(api: Api, active: boolean = true) {
   const token = await getPushToken();
-  await api.apiSetDeviceId(token, active);
+  if (token) {
+    await api.apiSetDeviceId(token, active);
+  }
 }
 
 export async function checkPushToken(api: Api): Promise<boolean> {
-  return getPushToken().then(token => api.apiIsDeviceIdActive(token));
+  try {
+    const token = await getPushToken();
+    if (!token) {
+      return false;
+    }
+    return await api.apiIsDeviceIdActive(token);
+  }
+  catch (error) {
+    console.warn('Check push token error:', error);
+    Sentry.captureException(error);
+    return false;
+  }
 }
 
 export async function removePushToken(api: Api) {
-  const token = await getPushToken();
-  if (token != null) {
-    return api.apiRemoveDeviceId(token);
+  try {
+    const token = await getPushToken();
+    if (token != null) {
+      return await api.apiRemoveDeviceId(token);
+    }
+  }
+  catch (error) {
+    console.warn('Remove push token error:', error);
+    Sentry.captureException(error);
   }
 }

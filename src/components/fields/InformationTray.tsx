@@ -1,6 +1,6 @@
+import type React from 'react';
 import colors from '@styles/colors';
 import { elements } from '@styles/elements';
-import React from 'react';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 interface InformationTrayProps {

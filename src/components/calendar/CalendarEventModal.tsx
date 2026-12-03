@@ -2,7 +2,6 @@ import type { event } from '@/types/event';
 import type { LabelValue } from '@/utility/reactForm';
 import { fromDateId } from '@marceloterreiro/flash-calendar';
 import { useStore } from '@tanstack/react-form';
-import React from 'react';
 import { Alert, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import KeyboardAvoidingCustomView from '@/components/KeyboardAvoidingCustomView';
 import ModalFade from '@/components/modals/common/ModalFade';

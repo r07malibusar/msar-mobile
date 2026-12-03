@@ -60,6 +60,7 @@ function Page() {
   const [snoozeModalVisible, setSnoozeModalVisible] = useState(false);
   const [snoozeDatePickerVisible, setSnoozeDatePickerVisible] = useState(false);
   const [snoozeExpireTime, setSnoozeExpireTime] = useState(() => getSnoozeExpires());
+
   const chatHasUnread = useChatUnread();
   const numberActiveCallouts = useNumberActiveCallouts();
   const { api } = useAuth();
@@ -71,10 +72,10 @@ function Page() {
   const items: Items[] = [
     { text: 'Callouts', icon: 'car-emergency', url: '/callout-list', badge: numberActiveCallouts },
     { text: 'Messages', icon: 'forum-outline', url: '/chat', badge: chatHasUnread ? '!' : undefined },
+    { text: 'Coordinates', icon: 'crosshairs-gps', url: '/coordinate-converter' },
     { text: 'Roster', icon: 'account-multiple-outline', url: '/roster' },
     { text: 'Certs', icon: 'certificate', url: '/certs' },
     { text: 'Calendar', icon: 'calendar', url: '/calendar' },
-    { text: 'Access Codes', icon: 'key-outline', url: '/access-codes' },
     { text: 'Settings', icon: 'cog', url: '/settings' },
     { text: snoozeTitle, icon: 'alarm-snooze', key: 'snooze', onPress: () => setSnoozeModalVisible(true) },
   ];
@@ -84,6 +85,7 @@ function Page() {
     StatusBar.setBarStyle('dark-content');
   }
   else if (Platform.OS === 'android') {
+    (StatusBar as any).setBackgroundColor(colors.primaryBg);
     StatusBar.setBarStyle('light-content');
   }
 

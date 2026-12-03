@@ -1,9 +1,10 @@
 import type { IMultiSelectRef } from '@carlos3g/element-dropdown';
+import type React from 'react';
 import type { LabelValue } from '@/utility/reactForm';
 import { MultiSelect } from '@carlos3g/element-dropdown';
 import colors from '@styles/colors';
 import { elements } from '@styles/elements';
-import React, { useRef } from 'react';
+import { useRef } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { emptyComponent } from '@/components/inputs/DropdownCommon';
 

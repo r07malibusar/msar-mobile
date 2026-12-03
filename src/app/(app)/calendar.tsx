@@ -149,8 +149,7 @@ function Page() {
           events={events}
           patrols={patrols}
           calendarFirstDayOfWeek="monday"
-          // @ts-expect-error: force null to float height
-          calendarDayHeight={null}
+          calendarDayHeight={undefined}
           theme={linearTheme}
           onCalendarDayPress={onCalendarDayPress}
           onPreviousMonthPress={handlePreviousMonth}

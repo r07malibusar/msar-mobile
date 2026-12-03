@@ -1,5 +1,4 @@
 import colors from '@styles/colors';
-import React from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
 interface ActivityModalProps {

@@ -1,5 +1,6 @@
+import type React from 'react';
 import colors from '@styles/colors';
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import {
   BackHandler,
   StyleSheet,

@@ -7,7 +7,7 @@ import {
   storeSoundForChannel,
 } from '@storage/mmkv';
 import * as PushNotifications from '@utility/pushNotifications';
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 interface NotificationSettingsProps {
   title: string;

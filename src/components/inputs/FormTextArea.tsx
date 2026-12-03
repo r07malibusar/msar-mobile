@@ -2,7 +2,6 @@ import type { TextInputProps } from 'react-native';
 import colors from '@styles/colors';
 import { elements } from '@styles/elements';
 import { useStore } from '@tanstack/react-form';
-import React from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 import { useFieldContext } from '@/hooks/formContext';
 

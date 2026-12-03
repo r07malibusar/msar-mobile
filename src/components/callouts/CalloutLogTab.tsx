@@ -75,6 +75,7 @@ function CalloutLogTab({ id, useInfiniteQueryFn }: CalloutLogTabProps) {
                 timestamp={item.created_at}
                 status={item.status ?? ''}
                 id={item.id}
+                messageKey={item.key}
                 callout_id={id}
               />
             );

@@ -420,7 +420,7 @@ export class Api {
       console.log(error);
       Sentry.captureException(error);
       // eslint-disable-next-line no-alert
-      alert(`Error removing patrol: ${error.message}`);
+      alert(`Error removing patrol: ${(error as any).message}`);
     }
   }
 
@@ -459,7 +459,7 @@ export class Api {
       console.log(`assigned push token: ${JSON.stringify(data)}`);
     }
     catch (error) {
-      console.log(`Error saving push token: ${error.message}`);
+      console.log(`Error saving push token: ${(error as any).message}`);
     }
   }
 
@@ -474,7 +474,7 @@ export class Api {
     catch (error) {
       console.log(error);
       // eslint-disable-next-line no-alert
-      alert(`Error removing push token: ${error.message}`);
+      alert(`Error removing push token: ${(error as any).message}`);
     }
   }
 
@@ -553,7 +553,7 @@ export class Api {
     catch (error) {
       console.log(error);
       // eslint-disable-next-line no-alert
-      alert(`Error removing file: ${error.message}`);
+      alert(`Error removing file: ${(error as any).message}`);
     }
   }
 

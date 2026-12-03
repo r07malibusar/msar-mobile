@@ -1,7 +1,6 @@
 import LargeButton from '@components/inputs/LargeButton';
 import colors from '@styles/colors';
 import { elements } from '@styles/elements';
-import React from 'react';
 import {
   FlatList,
   StyleSheet,

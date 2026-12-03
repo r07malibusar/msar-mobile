@@ -1,9 +1,10 @@
 import type { IDropdownRef } from '@carlos3g/element-dropdown';
+import type React from 'react';
 import type { ImageRequireSource } from 'react-native';
 import { Dropdown } from '@carlos3g/element-dropdown';
 import colors from '@styles/colors';
 import { elements } from '@styles/elements';
-import React, { useRef } from 'react';
+import { useRef } from 'react';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { emptyComponent } from '@/components/inputs/DropdownCommon';
 

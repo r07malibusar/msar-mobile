@@ -1,0 +1,11 @@
+framework module w3w {
+  umbrella header "w3w.h"
+  export *
+
+  module * { export * }
+}
+
+module w3w.Swift {
+  header "w3w-Swift.h"
+  requires objc
+}

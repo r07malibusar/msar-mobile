@@ -1,0 +1,795 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/distiller/project/core-sdk/build/Build/Intermediates.noindex/ArchiveIntermediates/w3w-watchos/InstallationBuildProductsLocation/Library/Frameworks/w3w.framework/w3w'
+relocations:
+  - { offset: 0x7B72A, size: 0x8, addend: 0x0, symName: _w3wVersionString, symObjAddr: 0x0, symBinAddr: 0xCBA30, symSize: 0x0 }
+  - { offset: 0x7B75E, size: 0x8, addend: 0x0, symName: _w3wVersionNumber, symObjAddr: 0x28, symBinAddr: 0xCBA58, symSize: 0x0 }
+  - { offset: 0x8121C, size: 0x8, addend: 0x0, symName: __ZNSt3__120__throw_length_errorB8ne180100EPKc, symObjAddr: 0x10D0, symBinAddr: 0x2CB0, symSize: 0x50 }
+  - { offset: 0x8125D, size: 0x8, addend: 0x0, symName: __ZNSt3__127__tree_balance_after_insertB8ne180100IPNS_16__tree_node_baseIPvEEEEvT_S5_, symObjAddr: 0x14A0, symBinAddr: 0x3080, symSize: 0x160 }
+  - { offset: 0x8379D, size: 0x8, addend: 0x0, symName: '-[W3wCountry initWithCode:error:]', symObjAddr: 0x0, symBinAddr: 0x1BE0, symSize: 0x2A0 }
+  - { offset: 0x84730, size: 0x8, addend: 0x0, symName: __ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0x10C0, symBinAddr: 0x2CA0, symSize: 0x10 }
+  - { offset: 0x8475A, size: 0x8, addend: 0x0, symName: __ZNSt3__120__throw_length_errorB8ne180100EPKc, symObjAddr: 0x10D0, symBinAddr: 0x2CB0, symSize: 0x50 }
+  - { offset: 0x84765, size: 0x8, addend: 0x0, symName: '-[W3wCountry initWithCode:error:].cold.1', symObjAddr: 0x1BC0, symBinAddr: 0xC9760, symSize: 0x20 }
+  - { offset: 0x84A01, size: 0x8, addend: 0x0, symName: '-[W3wCountry initWithCppCountry:]', symObjAddr: 0x2B0, symBinAddr: 0x1E90, symSize: 0x120 }
+  - { offset: 0x8535D, size: 0x8, addend: 0x0, symName: __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm, symObjAddr: 0x1030, symBinAddr: 0x2C10, symSize: 0x90 }
+  - { offset: 0x8578C, size: 0x8, addend: 0x0, symName: '-[W3wCountry initWithCppCountry:].cold.1', symObjAddr: 0x1BE0, symBinAddr: 0xC9780, symSize: 0x17 }
+  - { offset: 0x8596C, size: 0x8, addend: 0x0, symName: '-[W3wCountry country]', symObjAddr: 0x3D0, symBinAddr: 0x1FB0, symSize: 0x40 }
+  - { offset: 0x85A86, size: 0x8, addend: 0x0, symName: '-[W3wCountry code]', symObjAddr: 0x410, symBinAddr: 0x1FF0, symSize: 0x90 }
+  - { offset: 0x85E7E, size: 0x8, addend: 0x0, symName: '+[W3wCountry is_valid:]', symObjAddr: 0x4A0, symBinAddr: 0x2080, symSize: 0x180 }
+  - { offset: 0x869AD, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0x620, symBinAddr: 0x2200, symSize: 0x50 }
+  - { offset: 0x86BD0, size: 0x8, addend: 0x0, symName: '-[W3wCountry optional_country]', symObjAddr: 0x670, symBinAddr: 0x2250, symSize: 0x30 }
+  - { offset: 0x86C84, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0x6A0, symBinAddr: 0x2280, symSize: 0x80 }
+  - { offset: 0x86FFF, size: 0x8, addend: 0x0, symName: '-[W3wCountry setOptional_country:]', symObjAddr: 0x720, symBinAddr: 0x2300, symSize: 0x20 }
+  - { offset: 0x87040, size: 0x8, addend: 0x0, symName: '-[W3wCountry .cxx_destruct]', symObjAddr: 0x740, symBinAddr: 0x2320, symSize: 0x20 }
+  - { offset: 0x872E8, size: 0x8, addend: 0x0, symName: '-[W3wCountry .cxx_construct]', symObjAddr: 0x760, symBinAddr: 0x2340, symSize: 0x10 }
+  - { offset: 0x878F9, size: 0x8, addend: 0x0, symName: '-[W3wCountries initWithCountries:error:]', symObjAddr: 0x770, symBinAddr: 0x2350, symSize: 0x430 }
+  - { offset: 0x88661, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE25__emplace_unique_key_argsIS2_JS2_EEENS_4pairINS_15__tree_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEbEERKT_DpOT0_, symObjAddr: 0x1AD0, symBinAddr: 0x36B0, symSize: 0xF0 }
+  - { offset: 0x88A4F, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE30__emplace_hint_unique_key_argsIS2_JRKS2_EEENS_4pairINS_15__tree_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEbEENS_21__tree_const_iteratorIS2_SG_lEERKT_DpOT0_, symObjAddr: 0x1150, symBinAddr: 0x2D30, symSize: 0xD0 }
+  - { offset: 0x88EE8, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE7destroyEPNS_11__tree_nodeIS2_PvEE, symObjAddr: 0x1600, symBinAddr: 0x31E0, symSize: 0x50 }
+  - { offset: 0x8921C, size: 0x8, addend: 0x0, symName: '-[W3wCountries initWithCppCountries:]', symObjAddr: 0xBA0, symBinAddr: 0x2780, symSize: 0x170 }
+  - { offset: 0x89923, size: 0x8, addend: 0x0, symName: '-[W3wCountries as_array]', symObjAddr: 0xD10, symBinAddr: 0x28F0, symSize: 0x1D0 }
+  - { offset: 0x8A309, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_.42, symObjAddr: 0xEE0, symBinAddr: 0x2AC0, symSize: 0xA0 }
+  - { offset: 0x8A6BB, size: 0x8, addend: 0x0, symName: '-[W3wCountries countries]', symObjAddr: 0xF80, symBinAddr: 0x2B60, symSize: 0x30 }
+  - { offset: 0x8A73A, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_.43, symObjAddr: 0xFB0, symBinAddr: 0x2B90, symSize: 0x20 }
+  - { offset: 0x8A76A, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_.43, symObjAddr: 0xFB0, symBinAddr: 0x2B90, symSize: 0x20 }
+  - { offset: 0x8A790, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_.43, symObjAddr: 0xFB0, symBinAddr: 0x2B90, symSize: 0x20 }
+  - { offset: 0x8A822, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE14__assign_multiINS_21__tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SF_, symObjAddr: 0x1650, symBinAddr: 0x3230, symSize: 0x310 }
+  - { offset: 0x8ADB4, size: 0x8, addend: 0x0, symName: '-[W3wCountries setCountries:]', symObjAddr: 0xFD0, symBinAddr: 0x2BB0, symSize: 0x20 }
+  - { offset: 0x8ADF5, size: 0x8, addend: 0x0, symName: '-[W3wCountries .cxx_destruct]', symObjAddr: 0xFF0, symBinAddr: 0x2BD0, symSize: 0x20 }
+  - { offset: 0x8AEAF, size: 0x8, addend: 0x0, symName: '-[W3wCountries .cxx_construct]', symObjAddr: 0x1010, symBinAddr: 0x2BF0, symSize: 0x20 }
+  - { offset: 0x8AFD0, size: 0x8, addend: 0x0, symName: __ZNSt12length_errorC1B8ne180100EPKc, symObjAddr: 0x1120, symBinAddr: 0x2D00, symSize: 0x30 }
+  - { offset: 0x8B2AD, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE12__find_equalIS2_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS2_PNS_11__tree_nodeIS2_SA_EElEERPNS_15__tree_end_nodeISC_EESD_RKT_, symObjAddr: 0x1220, symBinAddr: 0x2E00, symSize: 0x240 }
+  - { offset: 0x8B8C8, size: 0x8, addend: 0x0, symName: __ZNSt3__110unique_ptrINS_11__tree_nodeIN10what3words7CountryEPvEENS_22__tree_node_destructorINS_9allocatorIS5_EEEEED1B8ne180100Ev, symObjAddr: 0x1460, symBinAddr: 0x3040, symSize: 0x40 }
+  - { offset: 0x8BDD6, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE15__emplace_multiIJRKS2_EEENS_15__tree_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEDpOT_, symObjAddr: 0x19C0, symBinAddr: 0x35A0, symSize: 0x110 }
+  - { offset: 0x8C25C, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words7CountryENS_4lessIS2_EENS_9allocatorIS2_EEE18_DetachedTreeCacheD1B8ne180100Ev, symObjAddr: 0x1960, symBinAddr: 0x3540, symSize: 0x60 }
+  - { offset: 0x8EB80, size: 0x8, addend: 0x0, symName: '+[W3wData prepareW3wDataWithError:]', symObjAddr: 0x0, symBinAddr: 0x37A0, symSize: 0x440 }
+  - { offset: 0x8EB95, size: 0x8, addend: 0x0, symName: '+[W3wData prepareW3wDataWithError:]', symObjAddr: 0x0, symBinAddr: 0x37A0, symSize: 0x440 }
+  - { offset: 0x8EF57, size: 0x8, addend: 0x0, symName: '+[W3wData sha256:]', symObjAddr: 0x440, symBinAddr: 0x3BE0, symSize: 0x250 }
+  - { offset: 0x92338, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox initWithSw:ne:error:]', symObjAddr: 0x0, symBinAddr: 0x3E30, symSize: 0x170 }
+  - { offset: 0x92492, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox initWithCppBoundingBox:]', symObjAddr: 0x180, symBinAddr: 0x3FA0, symSize: 0x80 }
+  - { offset: 0x92531, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox sw]', symObjAddr: 0x200, symBinAddr: 0x4020, symSize: 0x90 }
+  - { offset: 0x925DE, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox ne]', symObjAddr: 0x290, symBinAddr: 0x40B0, symSize: 0x90 }
+  - { offset: 0x9278F, size: 0x8, addend: 0x0, symName: '+[W3wBoundingBox are_valid:ne:]', symObjAddr: 0x320, symBinAddr: 0x4140, symSize: 0x110 }
+  - { offset: 0x92B4E, size: 0x8, addend: 0x0, symName: '+[W3wBoundingBox is_valid:ne:]', symObjAddr: 0x430, symBinAddr: 0x4250, symSize: 0x30 }
+  - { offset: 0x92BB1, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox description]', symObjAddr: 0x460, symBinAddr: 0x4280, symSize: 0xE0 }
+  - { offset: 0x92C6E, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox box]', symObjAddr: 0x540, symBinAddr: 0x4360, symSize: 0x30 }
+  - { offset: 0x92CA5, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox setBox:]', symObjAddr: 0x570, symBinAddr: 0x4390, symSize: 0x20 }
+  - { offset: 0x92D57, size: 0x8, addend: 0x0, symName: '-[W3wBoundingBox .cxx_construct]', symObjAddr: 0x590, symBinAddr: 0x43B0, symSize: 0x14 }
+  - { offset: 0x94BC6, size: 0x8, addend: 0x0, symName: _zipOpen4, symObjAddr: 0x0, symBinAddr: 0x43D0, symSize: 0xDB0 }
+  - { offset: 0x94BDF, size: 0x8, addend: 0x0, symName: _zip_copyright, symObjAddr: 0x39B0, symBinAddr: 0xCBA90, symSize: 0x0 }
+  - { offset: 0x9540F, size: 0x8, addend: 0x0, symName: _zipOpen4, symObjAddr: 0x0, symBinAddr: 0x43D0, symSize: 0xDB0 }
+  - { offset: 0x9633F, size: 0x8, addend: 0x0, symName: _zip64local_getLong, symObjAddr: 0xDB0, symBinAddr: 0x5180, symSize: 0x160 }
+  - { offset: 0x9657A, size: 0x8, addend: 0x0, symName: _add_data_in_datablock, symObjAddr: 0x1220, symBinAddr: 0x55F0, symSize: 0x260 }
+  - { offset: 0x9668B, size: 0x8, addend: 0x0, symName: _zip64local_getLong64, symObjAddr: 0xFC0, symBinAddr: 0x5390, symSize: 0x260 }
+  - { offset: 0x96A86, size: 0x8, addend: 0x0, symName: _zip64local_getShort, symObjAddr: 0xF10, symBinAddr: 0x52E0, symSize: 0xB0 }
+  - { offset: 0x96BE3, size: 0x8, addend: 0x0, symName: _zipOpen2, symObjAddr: 0x1480, symBinAddr: 0x5850, symSize: 0x70 }
+  - { offset: 0x96D67, size: 0x8, addend: 0x0, symName: _zipOpen2_64, symObjAddr: 0x14F0, symBinAddr: 0x58C0, symSize: 0x60 }
+  - { offset: 0x96E1F, size: 0x8, addend: 0x0, symName: _zipOpen3, symObjAddr: 0x1550, symBinAddr: 0x5920, symSize: 0x80 }
+  - { offset: 0x96EDC, size: 0x8, addend: 0x0, symName: _zipOpen3_64, symObjAddr: 0x15D0, symBinAddr: 0x59A0, symSize: 0x60 }
+  - { offset: 0x97003, size: 0x8, addend: 0x0, symName: _zipOpen, symObjAddr: 0x1630, symBinAddr: 0x5A00, symSize: 0x20 }
+  - { offset: 0x970AA, size: 0x8, addend: 0x0, symName: _zipOpen64, symObjAddr: 0x1650, symBinAddr: 0x5A20, symSize: 0x20 }
+  - { offset: 0x9745B, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip4_64, symObjAddr: 0x1670, symBinAddr: 0x5A40, symSize: 0xE50 }
+  - { offset: 0x986EA, size: 0x8, addend: 0x0, symName: _zipCloseFileInZipRaw64, symObjAddr: 0x2D30, symBinAddr: 0x7100, symSize: 0x600 }
+  - { offset: 0x98EB8, size: 0x8, addend: 0x0, symName: _zipGoToNextDisk, symObjAddr: 0x24D0, symBinAddr: 0x68A0, symSize: 0x140 }
+  - { offset: 0x990D1, size: 0x8, addend: 0x0, symName: _zipCloseFileInZip, symObjAddr: 0x24C0, symBinAddr: 0x6890, symSize: 0x10 }
+  - { offset: 0x9913E, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip4, symObjAddr: 0x2610, symBinAddr: 0x69E0, symSize: 0x90 }
+  - { offset: 0x992C5, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip3, symObjAddr: 0x26A0, symBinAddr: 0x6A70, symSize: 0x90 }
+  - { offset: 0x9942A, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip3_64, symObjAddr: 0x2730, symBinAddr: 0x6B00, symSize: 0x80 }
+  - { offset: 0x995A0, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip2, symObjAddr: 0x27B0, symBinAddr: 0x6B80, symSize: 0x70 }
+  - { offset: 0x996B1, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip2_64, symObjAddr: 0x2820, symBinAddr: 0x6BF0, symSize: 0x80 }
+  - { offset: 0x997D2, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip64, symObjAddr: 0x28A0, symBinAddr: 0x6C70, symSize: 0x70 }
+  - { offset: 0x998E3, size: 0x8, addend: 0x0, symName: _zipOpenNewFileInZip, symObjAddr: 0x2910, symBinAddr: 0x6CE0, symSize: 0x70 }
+  - { offset: 0x999E4, size: 0x8, addend: 0x0, symName: _zipWriteInFileInZip, symObjAddr: 0x2980, symBinAddr: 0x6D50, symSize: 0x200 }
+  - { offset: 0x99B01, size: 0x8, addend: 0x0, symName: _zip64FlushWriteBuffer, symObjAddr: 0x2B80, symBinAddr: 0x6F50, symSize: 0x1A0 }
+  - { offset: 0x99CC4, size: 0x8, addend: 0x0, symName: _zipCloseFileInZipRaw, symObjAddr: 0x2D20, symBinAddr: 0x70F0, symSize: 0x10 }
+  - { offset: 0x99D66, size: 0x8, addend: 0x0, symName: _zipClose, symObjAddr: 0x3330, symBinAddr: 0x7700, symSize: 0x67D }
+  - { offset: 0x9AA70, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType initWithType:error:]', symObjAddr: 0x0, symBinAddr: 0x7D80, symSize: 0x140 }
+  - { offset: 0x9F99D, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType initWithType:error:]', symObjAddr: 0x0, symBinAddr: 0x7D80, symSize: 0x140 }
+  - { offset: 0xA042D, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType name]', symObjAddr: 0x140, symBinAddr: 0x7EC0, symSize: 0xF0 }
+  - { offset: 0xA0D5C, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType input_type]', symObjAddr: 0x230, symBinAddr: 0x7FB0, symSize: 0x40 }
+  - { offset: 0xA0FD3, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType getAvailable]', symObjAddr: 0x270, symBinAddr: 0x7FF0, symSize: 0x260 }
+  - { offset: 0xA1840, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEED1B8ne180100Ev, symObjAddr: 0x4D0, symBinAddr: 0x8250, symSize: 0x70 }
+  - { offset: 0xA1AD1, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType vocon_hybrid]', symObjAddr: 0x540, symBinAddr: 0x82C0, symSize: 0x50 }
+  - { offset: 0xA1B28, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType text]', symObjAddr: 0x590, symBinAddr: 0x8310, symSize: 0x50 }
+  - { offset: 0xA1B7F, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType nmdpAsr]', symObjAddr: 0x5E0, symBinAddr: 0x8360, symSize: 0x50 }
+  - { offset: 0xA1BD6, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType genericVoice]', symObjAddr: 0x630, symBinAddr: 0x83B0, symSize: 0x50 }
+  - { offset: 0xA1C2D, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType speechmatics]', symObjAddr: 0x680, symBinAddr: 0x8400, symSize: 0x50 }
+  - { offset: 0xA1C84, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType mihup]', symObjAddr: 0x6D0, symBinAddr: 0x8450, symSize: 0x50 }
+  - { offset: 0xA1CDB, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType mawdoo3]', symObjAddr: 0x720, symBinAddr: 0x84A0, symSize: 0x50 }
+  - { offset: 0xA1D32, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType ocrSdk]', symObjAddr: 0x770, symBinAddr: 0x84F0, symSize: 0x50 }
+  - { offset: 0xA1D89, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestInputType vinBigData]', symObjAddr: 0x7C0, symBinAddr: 0x8540, symSize: 0x50 }
+  - { offset: 0xA1F0F, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0x810, symBinAddr: 0x8590, symSize: 0x50 }
+  - { offset: 0xA2134, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType optional_input_type]', symObjAddr: 0x860, symBinAddr: 0x85E0, symSize: 0x30 }
+  - { offset: 0xA21E9, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0x890, symBinAddr: 0x8610, symSize: 0x80 }
+  - { offset: 0xA2568, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType setOptional_input_type:]', symObjAddr: 0x910, symBinAddr: 0x8690, symSize: 0x20 }
+  - { offset: 0xA25A9, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType .cxx_destruct]', symObjAddr: 0x930, symBinAddr: 0x86B0, symSize: 0x20 }
+  - { offset: 0xA2853, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestInputType .cxx_construct]', symObjAddr: 0x950, symBinAddr: 0x86D0, symSize: 0x10 }
+  - { offset: 0xA48F1, size: 0x8, addend: 0x0, symName: '-[NSURL(W3wKitExtensions) volumeName]', symObjAddr: 0x0, symBinAddr: 0x86E0, symSize: 0xD4 }
+  - { offset: 0xA48FF, size: 0x8, addend: 0x0, symName: '-[NSURL(W3wKitExtensions) volumeName]', symObjAddr: 0x0, symBinAddr: 0x86E0, symSize: 0xD4 }
+  - { offset: 0xA4A54, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion initWithCppSuggestion:]', symObjAddr: 0x0, symBinAddr: 0x87C0, symSize: 0x240 }
+  - { offset: 0xA540D, size: 0x8, addend: 0x0, symName: __ZN10what3words25throw_bad_optional_accessEv, symObjAddr: 0x1090, symBinAddr: 0x9730, symSize: 0x9 }
+  - { offset: 0xA9714, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion initWithCppSuggestion:]', symObjAddr: 0x0, symBinAddr: 0x87C0, symSize: 0x240 }
+  - { offset: 0xAA45F, size: 0x8, addend: 0x0, symName: __ZN10what3words10SuggestionC2ERKS0_, symObjAddr: 0xC90, symBinAddr: 0x9450, symSize: 0x190 }
+  - { offset: 0xAAC2E, size: 0x8, addend: 0x0, symName: __ZN20w3w_optional_details15OptionalPayloadIN10what3words10SuggestionELb0ELb0ELb0ELb0ELb0EE9_destructEv, symObjAddr: 0xF40, symBinAddr: 0x95E0, symSize: 0x90 }
+  - { offset: 0xAB34C, size: 0x8, addend: 0x0, symName: __ZN10what3words10SuggestionD1Ev, symObjAddr: 0x240, symBinAddr: 0x8A00, symSize: 0x90 }
+  - { offset: 0xABA4D, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion suggestion]', symObjAddr: 0x2D0, symBinAddr: 0x8A90, symSize: 0x100 }
+  - { offset: 0xABF01, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion threeWordAddress]', symObjAddr: 0x3D0, symBinAddr: 0x8B90, symSize: 0x100 }
+  - { offset: 0xAC6AF, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion country]', symObjAddr: 0x4D0, symBinAddr: 0x8C90, symSize: 0x140 }
+  - { offset: 0xAD17E, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion language]', symObjAddr: 0x610, symBinAddr: 0x8DD0, symSize: 0x190 }
+  - { offset: 0xADB76, size: 0x8, addend: 0x0, symName: __ZN10what3words8LanguageD1Ev, symObjAddr: 0x7A0, symBinAddr: 0x8F60, symSize: 0x40 }
+  - { offset: 0xADE32, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion nearestPlace]', symObjAddr: 0x7E0, symBinAddr: 0x8FA0, symSize: 0x1B0 }
+  - { offset: 0xAED55, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion distanceToFocus]', symObjAddr: 0x990, symBinAddr: 0x9150, symSize: 0x1F0 }
+  - { offset: 0xAFCD0, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0xB80, symBinAddr: 0x9340, symSize: 0x30 }
+  - { offset: 0xAFE32, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion optional_suggestion]', symObjAddr: 0xBB0, symBinAddr: 0x9370, symSize: 0x30 }
+  - { offset: 0xAFEC9, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0xBE0, symBinAddr: 0x93A0, symSize: 0x60 }
+  - { offset: 0xB0002, size: 0x8, addend: 0x0, symName: __ZN10what3words10SuggestionaSERKS0_, symObjAddr: 0xFD0, symBinAddr: 0x9670, symSize: 0xC0 }
+  - { offset: 0xB02DF, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion setOptional_suggestion:]', symObjAddr: 0xC40, symBinAddr: 0x9400, symSize: 0x20 }
+  - { offset: 0xB0320, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion .cxx_destruct]', symObjAddr: 0xC60, symBinAddr: 0x9420, symSize: 0x20 }
+  - { offset: 0xB0478, size: 0x8, addend: 0x0, symName: '-[W3wSuggestion .cxx_construct]', symObjAddr: 0xC80, symBinAddr: 0x9440, symSize: 0x10 }
+  - { offset: 0xB5E0A, size: 0x8, addend: 0x0, symName: '+[W3wLanguage english]', symObjAddr: 0x0, symBinAddr: 0x9740, symSize: 0x40 }
+  - { offset: 0xB5FEF, size: 0x8, addend: 0x0, symName: '-[W3wLanguage initWithCode:error:]', symObjAddr: 0x40, symBinAddr: 0x9780, symSize: 0x200 }
+  - { offset: 0xB67E9, size: 0x8, addend: 0x0, symName: '-[W3wLanguage initWithLocale:error:]', symObjAddr: 0x290, symBinAddr: 0x9980, symSize: 0x200 }
+  - { offset: 0xB6F43, size: 0x8, addend: 0x0, symName: '-[W3wLanguage initWithCppLanguage:]', symObjAddr: 0x490, symBinAddr: 0x9B80, symSize: 0x1A0 }
+  - { offset: 0xB7A78, size: 0x8, addend: 0x0, symName: '+[W3wLanguage locale:error:]', symObjAddr: 0x630, symBinAddr: 0x9D20, symSize: 0x70 }
+  - { offset: 0xB7B65, size: 0x8, addend: 0x0, symName: '-[W3wLanguage code]', symObjAddr: 0x6A0, symBinAddr: 0x9D90, symSize: 0xA0 }
+  - { offset: 0xB7EBF, size: 0x8, addend: 0x0, symName: '-[W3wLanguage locale]', symObjAddr: 0x740, symBinAddr: 0x9E30, symSize: 0xA0 }
+  - { offset: 0xB84D0, size: 0x8, addend: 0x0, symName: '+[W3wLanguage is_valid:]', symObjAddr: 0x7E0, symBinAddr: 0x9ED0, symSize: 0x180 }
+  - { offset: 0xB8F49, size: 0x8, addend: 0x0, symName: '-[W3wLanguage description]', symObjAddr: 0x960, symBinAddr: 0xA050, symSize: 0x130 }
+  - { offset: 0xB9501, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0xA90, symBinAddr: 0xA180, symSize: 0x80 }
+  - { offset: 0xB97AB, size: 0x8, addend: 0x0, symName: '-[W3wLanguage language]', symObjAddr: 0xB10, symBinAddr: 0xA200, symSize: 0x30 }
+  - { offset: 0xB9805, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0xB40, symBinAddr: 0xA230, symSize: 0x30 }
+  - { offset: 0xB985D, size: 0x8, addend: 0x0, symName: '-[W3wLanguage setLanguage:]', symObjAddr: 0xB70, symBinAddr: 0xA260, symSize: 0x20 }
+  - { offset: 0xB989E, size: 0x8, addend: 0x0, symName: '-[W3wLanguage .cxx_destruct]', symObjAddr: 0xB90, symBinAddr: 0xA280, symSize: 0x40 }
+  - { offset: 0xB9C5C, size: 0x8, addend: 0x0, symName: '-[W3wLanguage .cxx_construct]', symObjAddr: 0xBD0, symBinAddr: 0xA2C0, symSize: 0x20 }
+  - { offset: 0xC9CEB, size: 0x8, addend: 0x0, symName: __ZSt28__throw_bad_array_new_lengthB8ne180100v, symObjAddr: 0x3330, symBinAddr: 0xD140, symSize: 0x40 }
+  - { offset: 0xCBC24, size: 0x8, addend: 0x0, symName: '-[W3wEngine initEngineWithDataPath:options:error:]', symObjAddr: 0x0, symBinAddr: 0xA2E0, symSize: 0x6B0 }
+  - { offset: 0xCCE35, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words26EngineOptionImplementationEEENS_9allocatorIS4_EEE21__push_back_slow_pathIS4_EEPS4_OT_, symObjAddr: 0x3370, symBinAddr: 0xD180, symSize: 0x170 }
+  - { offset: 0xCD438, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words26EngineOptionImplementationEEENS_9allocatorIS4_EEEC2ERKS7_, symObjAddr: 0x34F0, symBinAddr: 0xD300, symSize: 0xD0 }
+  - { offset: 0xCD896, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words26EngineOptionImplementationEEENS_9allocatorIS4_EEED1B8ne180100Ev, symObjAddr: 0x6F0, symBinAddr: 0xA9D0, symSize: 0x90 }
+  - { offset: 0xCDAA8, size: 0x8, addend: 0x0, symName: __ZNSt3__110shared_ptrIN10what3words26EngineOptionImplementationEED1B8ne180100Ev, symObjAddr: 0x6B0, symBinAddr: 0xA990, symSize: 0x40 }
+  - { offset: 0xCDB49, size: 0x8, addend: 0x0, symName: '+[W3wEngine newServerEngineWithError:]', symObjAddr: 0x790, symBinAddr: 0xAA60, symSize: 0x20 }
+  - { offset: 0xCDBA7, size: 0x8, addend: 0x0, symName: '+[W3wEngine newServerEngineWithW3wDataPath:error:]', symObjAddr: 0x7B0, symBinAddr: 0xAA80, symSize: 0x70 }
+  - { offset: 0xCDC58, size: 0x8, addend: 0x0, symName: '+[W3wEngine newDeviceEngineWithError:]', symObjAddr: 0x820, symBinAddr: 0xAAF0, symSize: 0x20 }
+  - { offset: 0xCDCB6, size: 0x8, addend: 0x0, symName: '+[W3wEngine newDeviceEngineWithW3wDataPath:error:]', symObjAddr: 0x840, symBinAddr: 0xAB10, symSize: 0x70 }
+  - { offset: 0xCDD88, size: 0x8, addend: 0x0, symName: '-[W3wEngine initEngine:w3wDataPath:error:]', symObjAddr: 0x8B0, symBinAddr: 0xAB80, symSize: 0x120 }
+  - { offset: 0xCDF22, size: 0x8, addend: 0x0, symName: '-[W3wEngine get_engine]', symObjAddr: 0x9D0, symBinAddr: 0xACA0, symSize: 0x10 }
+  - { offset: 0xCDF77, size: 0x8, addend: 0x0, symName: '-[W3wEngine initGeocoderWithDataPath:isDeviceEngine:error:]', symObjAddr: 0x9E0, symBinAddr: 0xACB0, symSize: 0x300 }
+  - { offset: 0xCEF20, size: 0x8, addend: 0x0, symName: '-[W3wEngine dealloc]', symObjAddr: 0xCE0, symBinAddr: 0xAFB0, symSize: 0x50 }
+  - { offset: 0xCF108, size: 0x8, addend: 0x0, symName: '-[W3wEngine convertTo3WA:language:error:]', symObjAddr: 0xD30, symBinAddr: 0xB000, symSize: 0x1F0 }
+  - { offset: 0xCFBC0, size: 0x8, addend: 0x0, symName: '-[W3wEngine convertToCoordinates:error:]', symObjAddr: 0xF60, symBinAddr: 0xB1F0, symSize: 0x1E0 }
+  - { offset: 0xD047B, size: 0x8, addend: 0x0, symName: '-[W3wEngine autosuggest:error:]', symObjAddr: 0x1140, symBinAddr: 0xB3D0, symSize: 0x30 }
+  - { offset: 0xD09B7, size: 0x8, addend: 0x0, symName: '-[W3wEngine autosuggest:options:error:]', symObjAddr: 0x1170, symBinAddr: 0xB400, symSize: 0x680 }
+  - { offset: 0xD1DAE, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words31AutosuggestOptionImplementationEEENS_9allocatorIS4_EEE21__push_back_slow_pathIS4_EEPS4_OT_, symObjAddr: 0x35D0, symBinAddr: 0xD3D0, symSize: 0x170 }
+  - { offset: 0xD239F, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words31AutosuggestOptionImplementationEEENS_9allocatorIS4_EEEC2ERKS7_, symObjAddr: 0x3750, symBinAddr: 0xD550, symSize: 0xD0 }
+  - { offset: 0xD27DA, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorIN10what3words10SuggestionENS_9allocatorIS2_EEE16__init_with_sizeB8ne180100IPS2_S7_EEvT_T0_m, symObjAddr: 0x38B0, symBinAddr: 0xD6B0, symSize: 0x110 }
+  - { offset: 0xD2CAC, size: 0x8, addend: 0x0, symName: __ZNSt3__19allocatorIN10what3words10SuggestionEE7destroyB8ne180100EPS2_, symObjAddr: 0x3820, symBinAddr: 0xD620, symSize: 0x90 }
+  - { offset: 0xD33D9, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorIN10what3words10SuggestionENS_9allocatorIS2_EEED1B8ne180100Ev, symObjAddr: 0x18C0, symBinAddr: 0xBA80, symSize: 0x70 }
+  - { offset: 0xD38BF, size: 0x8, addend: 0x0, symName: '-[W3wEngine languageOf3wa:error:]', symObjAddr: 0x1930, symBinAddr: 0xBAF0, symSize: 0x310 }
+  - { offset: 0xD4C57, size: 0x8, addend: 0x0, symName: __ZN10what3words8OptionalINS_8LanguageEED1Ev, symObjAddr: 0x1C40, symBinAddr: 0xBE00, symSize: 0x40 }
+  - { offset: 0xD508D, size: 0x8, addend: 0x0, symName: '-[W3wEngine gridSection:error:]', symObjAddr: 0x1C80, symBinAddr: 0xBE40, symSize: 0x430 }
+  - { offset: 0xD5692, size: 0x8, addend: 0x0, symName: '-[W3wEngine gridSquare:error:]', symObjAddr: 0x20B0, symBinAddr: 0xC270, symSize: 0x100 }
+  - { offset: 0xD57EE, size: 0x8, addend: 0x0, symName: '-[W3wEngine country:error:]', symObjAddr: 0x21B0, symBinAddr: 0xC370, symSize: 0x140 }
+  - { offset: 0xD5C47, size: 0x8, addend: 0x0, symName: '-[W3wEngine nearestPlace:language:error:]', symObjAddr: 0x22F0, symBinAddr: 0xC4B0, symSize: 0x210 }
+  - { offset: 0xD65CD, size: 0x8, addend: 0x0, symName: '-[W3wEngine languageListtoObjectiveC:]', symObjAddr: 0x2500, symBinAddr: 0xC6C0, symSize: 0x1D0 }
+  - { offset: 0xD6D30, size: 0x8, addend: 0x0, symName: '-[W3wEngine availableLanguages]', symObjAddr: 0x26D0, symBinAddr: 0xC890, symSize: 0x80 }
+  - { offset: 0xD6F25, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words8LanguageENS1_24CompareLexicographicallyENS_9allocatorIS2_EEE7destroyEPNS_11__tree_nodeIS2_PvEE, symObjAddr: 0x3A60, symBinAddr: 0xD860, symSize: 0x60 }
+  - { offset: 0xD734F, size: 0x8, addend: 0x0, symName: '-[W3wEngine availableLanguages:]', symObjAddr: 0x2750, symBinAddr: 0xC910, symSize: 0x80 }
+  - { offset: 0xD7557, size: 0x8, addend: 0x0, symName: '-[W3wEngine version]', symObjAddr: 0x27D0, symBinAddr: 0xC990, symSize: 0x90 }
+  - { offset: 0xD78C6, size: 0x8, addend: 0x0, symName: '-[W3wEngine dataVersion]', symObjAddr: 0x2860, symBinAddr: 0xCA20, symSize: 0x90 }
+  - { offset: 0xD7DD2, size: 0x8, addend: 0x0, symName: '-[W3wEngine extract_3was:]', symObjAddr: 0x28F0, symBinAddr: 0xCAB0, symSize: 0x2B0 }
+  - { offset: 0xD8F55, size: 0x8, addend: 0x0, symName: '-[W3wEngine createListOfSuggestions:]', symObjAddr: 0x2C10, symBinAddr: 0xCD60, symSize: 0x1E0 }
+  - { offset: 0xDA0D7, size: 0x8, addend: 0x0, symName: '+[W3wEngine createError:]', symObjAddr: 0x2E80, symBinAddr: 0xCF40, symSize: 0x1B0 }
+  - { offset: 0xDA243, size: 0x8, addend: 0x0, symName: '-[W3wEngine .cxx_destruct]', symObjAddr: 0x3030, symBinAddr: 0xD0F0, symSize: 0x30 }
+  - { offset: 0xDA414, size: 0x8, addend: 0x0, symName: '-[W3wEngine .cxx_construct]', symObjAddr: 0x3060, symBinAddr: 0xD120, symSize: 0x20 }
+  - { offset: 0xDA8C8, size: 0x8, addend: 0x0, symName: __ZNKSt3__16vectorINS_10shared_ptrIN10what3words26EngineOptionImplementationEEENS_9allocatorIS4_EEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0x34E0, symBinAddr: 0xD2F0, symSize: 0x10 }
+  - { offset: 0xDA8F2, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words26EngineOptionImplementationEEENS_9allocatorIS4_EEEC2ERKS7_, symObjAddr: 0x34F0, symBinAddr: 0xD300, symSize: 0xD0 }
+  - { offset: 0xDABA0, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words26EngineOptionImplementationEEENS_9allocatorIS4_EEEC2ERKS7_.cold.1, symObjAddr: 0x3AC0, symBinAddr: 0xC97A0, symSize: 0x80 }
+  - { offset: 0xDAFD8, size: 0x8, addend: 0x0, symName: __ZNKSt3__16vectorINS_10shared_ptrIN10what3words31AutosuggestOptionImplementationEEENS_9allocatorIS4_EEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0x3740, symBinAddr: 0xD540, symSize: 0x10 }
+  - { offset: 0xDB002, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words31AutosuggestOptionImplementationEEENS_9allocatorIS4_EEEC2ERKS7_, symObjAddr: 0x3750, symBinAddr: 0xD550, symSize: 0xD0 }
+  - { offset: 0xDB284, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorINS_10shared_ptrIN10what3words31AutosuggestOptionImplementationEEENS_9allocatorIS4_EEEC2ERKS7_.cold.1, symObjAddr: 0x3B40, symBinAddr: 0xC9820, symSize: 0x77 }
+  - { offset: 0xDB6F2, size: 0x8, addend: 0x0, symName: __ZNKSt3__16vectorIN10what3words10SuggestionENS_9allocatorIS2_EEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0x3A50, symBinAddr: 0xD850, symSize: 0x10 }
+  - { offset: 0xDB71C, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeIN10what3words8LanguageENS1_24CompareLexicographicallyENS_9allocatorIS2_EEE7destroyEPNS_11__tree_nodeIS2_PvEE, symObjAddr: 0x3A60, symBinAddr: 0xD860, symSize: 0x60 }
+  - { offset: 0xDB727, size: 0x8, addend: 0x0, symName: __ZNSt3__128__exception_guard_exceptionsINS_6vectorIN10what3words10SuggestionENS_9allocatorIS3_EEE16__destroy_vectorEED1B8ne180100Ev, symObjAddr: 0x39C0, symBinAddr: 0xD7C0, symSize: 0x90 }
+  - { offset: 0xDD7AE, size: 0x8, addend: 0x0, symName: '-[W3wEngineType initWithType:error:]', symObjAddr: 0x0, symBinAddr: 0xD8C0, symSize: 0x140 }
+  - { offset: 0xE2377, size: 0x8, addend: 0x0, symName: '-[W3wEngineType initWithType:error:]', symObjAddr: 0x0, symBinAddr: 0xD8C0, symSize: 0x140 }
+  - { offset: 0xE2E07, size: 0x8, addend: 0x0, symName: '-[W3wEngineType name]', symObjAddr: 0x140, symBinAddr: 0xDA00, symSize: 0xF0 }
+  - { offset: 0xE3736, size: 0x8, addend: 0x0, symName: '-[W3wEngineType engine_type]', symObjAddr: 0x230, symBinAddr: 0xDAF0, symSize: 0x40 }
+  - { offset: 0xE39AD, size: 0x8, addend: 0x0, symName: '+[W3wEngineType getAvailable]', symObjAddr: 0x270, symBinAddr: 0xDB30, symSize: 0x260 }
+  - { offset: 0xE4389, size: 0x8, addend: 0x0, symName: '+[W3wEngineType device]', symObjAddr: 0x540, symBinAddr: 0xDD90, symSize: 0x50 }
+  - { offset: 0xE43E0, size: 0x8, addend: 0x0, symName: '+[W3wEngineType server]', symObjAddr: 0x590, symBinAddr: 0xDDE0, symSize: 0x50 }
+  - { offset: 0xE4566, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0x5E0, symBinAddr: 0xDE30, symSize: 0x50 }
+  - { offset: 0xE478B, size: 0x8, addend: 0x0, symName: '-[W3wEngineType optional_engine_type]', symObjAddr: 0x630, symBinAddr: 0xDE80, symSize: 0x30 }
+  - { offset: 0xE4840, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0x660, symBinAddr: 0xDEB0, symSize: 0x80 }
+  - { offset: 0xE4BBF, size: 0x8, addend: 0x0, symName: '-[W3wEngineType setOptional_engine_type:]', symObjAddr: 0x6E0, symBinAddr: 0xDF30, symSize: 0x20 }
+  - { offset: 0xE4C00, size: 0x8, addend: 0x0, symName: '-[W3wEngineType .cxx_destruct]', symObjAddr: 0x700, symBinAddr: 0xDF50, symSize: 0x20 }
+  - { offset: 0xE4EAA, size: 0x8, addend: 0x0, symName: '-[W3wEngineType .cxx_construct]', symObjAddr: 0x720, symBinAddr: 0xDF70, symSize: 0x10 }
+  - { offset: 0xED5A9, size: 0x8, addend: 0x0, symName: '-[W3wPolygon initWithPoints:error:]', symObjAddr: 0x0, symBinAddr: 0xDF80, symSize: 0x550 }
+  - { offset: 0xEEA1A, size: 0x8, addend: 0x0, symName: __ZNKSt3__16vectorIN10what3words11CoordinatesENS_9allocatorIS2_EEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0xF00, symBinAddr: 0xEE70, symSize: 0x10 }
+  - { offset: 0xEEC4E, size: 0x8, addend: 0x0, symName: '-[W3wPolygon points]', symObjAddr: 0x560, symBinAddr: 0xE4D0, symSize: 0x1F0 }
+  - { offset: 0xEF5C6, size: 0x8, addend: 0x0, symName: '-[W3wPolygon polygon]', symObjAddr: 0x750, symBinAddr: 0xE6C0, symSize: 0x40 }
+  - { offset: 0xEF7AC, size: 0x8, addend: 0x0, symName: '+[W3wPolygon is_valid:]', symObjAddr: 0x790, symBinAddr: 0xE700, symSize: 0x3F0 }
+  - { offset: 0xF05C3, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0xB80, symBinAddr: 0xEAF0, symSize: 0xA0 }
+  - { offset: 0xF0B98, size: 0x8, addend: 0x0, symName: '-[W3wPolygon optional_polygon]', symObjAddr: 0xC20, symBinAddr: 0xEB90, symSize: 0x30 }
+  - { offset: 0xF0C0C, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0xC50, symBinAddr: 0xEBC0, symSize: 0x10 }
+  - { offset: 0xF0CA2, size: 0x8, addend: 0x0, symName: __ZN20w3w_optional_details15OptionalPayloadIN10what3words7PolygonELb0ELb0ELb0ELb0ELb0EEaSERKS3_, symObjAddr: 0xCC0, symBinAddr: 0xEC30, symSize: 0xF0 }
+  - { offset: 0xF148E, size: 0x8, addend: 0x0, symName: '-[W3wPolygon setOptional_polygon:]', symObjAddr: 0xC60, symBinAddr: 0xEBD0, symSize: 0x20 }
+  - { offset: 0xF14CF, size: 0x8, addend: 0x0, symName: '-[W3wPolygon .cxx_destruct]', symObjAddr: 0xC80, symBinAddr: 0xEBF0, symSize: 0x30 }
+  - { offset: 0xF17EE, size: 0x8, addend: 0x0, symName: '-[W3wPolygon .cxx_construct]', symObjAddr: 0xCB0, symBinAddr: 0xEC20, symSize: 0x10 }
+  - { offset: 0xF194E, size: 0x8, addend: 0x0, symName: __ZNSt3__16vectorIN10what3words11CoordinatesENS_9allocatorIS2_EEE18__assign_with_sizeB8ne180100IPS2_S7_EEvT_T0_l, symObjAddr: 0xDB0, symBinAddr: 0xED20, symSize: 0x150 }
+  - { offset: 0xF6FCA, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates initWithLat:lng:error:]', symObjAddr: 0x0, symBinAddr: 0xEE80, symSize: 0x100 }
+  - { offset: 0xF7075, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates initWithCoordinates:error:]', symObjAddr: 0x110, symBinAddr: 0xEF80, symSize: 0x100 }
+  - { offset: 0xF7110, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates initWithCppCoordinates:]', symObjAddr: 0x210, symBinAddr: 0xF080, symSize: 0x80 }
+  - { offset: 0xF7191, size: 0x8, addend: 0x0, symName: '+[W3wCoordinates lat:lng:error:]', symObjAddr: 0x290, symBinAddr: 0xF100, symSize: 0x50 }
+  - { offset: 0xF721A, size: 0x8, addend: 0x0, symName: '+[W3wCoordinates coordinates:error:]', symObjAddr: 0x2E0, symBinAddr: 0xF150, symSize: 0x50 }
+  - { offset: 0xF73A1, size: 0x8, addend: 0x0, symName: '+[W3wCoordinates are_valid:lng:]', symObjAddr: 0x330, symBinAddr: 0xF1A0, symSize: 0x90 }
+  - { offset: 0xF769B, size: 0x8, addend: 0x0, symName: '+[W3wCoordinates is_valid:lng:]', symObjAddr: 0x3C0, symBinAddr: 0xF230, symSize: 0x20 }
+  - { offset: 0xF7711, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates lat]', symObjAddr: 0x3E0, symBinAddr: 0xF250, symSize: 0x20 }
+  - { offset: 0xF775B, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates lng]', symObjAddr: 0x400, symBinAddr: 0xF270, symSize: 0x20 }
+  - { offset: 0xF77A7, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates description]', symObjAddr: 0x420, symBinAddr: 0xF290, symSize: 0x70 }
+  - { offset: 0xF7813, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates coordinates]', symObjAddr: 0x490, symBinAddr: 0xF300, symSize: 0x40 }
+  - { offset: 0xF784A, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates setCoordinates:]', symObjAddr: 0x4D0, symBinAddr: 0xF340, symSize: 0x40 }
+  - { offset: 0xF78C3, size: 0x8, addend: 0x0, symName: '-[W3wCoordinates .cxx_construct]', symObjAddr: 0x510, symBinAddr: 0xF380, symSize: 0x10 }
+  - { offset: 0xF970A, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithLanguage:]', symObjAddr: 0x0, symBinAddr: 0xF390, symSize: 0x180 }
+  - { offset: 0xFECFF, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithLanguage:]', symObjAddr: 0x0, symBinAddr: 0xF390, symSize: 0x180 }
+  - { offset: 0xFF3D9, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithNResults:]', symObjAddr: 0x200, symBinAddr: 0xF510, symSize: 0x110 }
+  - { offset: 0xFF658, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithFocus:]', symObjAddr: 0x310, symBinAddr: 0xF620, symSize: 0x140 }
+  - { offset: 0xFF91A, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithNFocusResults:]', symObjAddr: 0x450, symBinAddr: 0xF760, symSize: 0x110 }
+  - { offset: 0xFFB92, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithPreferLand:]', symObjAddr: 0x560, symBinAddr: 0xF870, symSize: 0x110 }
+  - { offset: 0xFFE03, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithClipToCircle:]', symObjAddr: 0x670, symBinAddr: 0xF980, symSize: 0x150 }
+  - { offset: 0x1000CE, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithClipToBoundingBox:]', symObjAddr: 0x7C0, symBinAddr: 0xFAD0, symSize: 0x150 }
+  - { offset: 0x1004D7, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithClipToPolygon:]', symObjAddr: 0x910, symBinAddr: 0xFC20, symSize: 0x180 }
+  - { offset: 0x100B06, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithClipToCountry:]', symObjAddr: 0xA90, symBinAddr: 0xFDA0, symSize: 0x180 }
+  - { offset: 0x101151, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithClipToCountries:]', symObjAddr: 0xC10, symBinAddr: 0xFF20, symSize: 0x170 }
+  - { offset: 0x101789, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption initWithInputType:]', symObjAddr: 0xD80, symBinAddr: 0x10090, symSize: 0x180 }
+  - { offset: 0x101CFA, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption description]', symObjAddr: 0xF00, symBinAddr: 0x10210, symSize: 0x90 }
+  - { offset: 0x101DA0, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption nResults:]', symObjAddr: 0xF90, symBinAddr: 0x102A0, symSize: 0x40 }
+  - { offset: 0x101DF7, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption nFocusResults:]', symObjAddr: 0xFD0, symBinAddr: 0x102E0, symSize: 0x40 }
+  - { offset: 0x101E4E, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption language:]', symObjAddr: 0x1010, symBinAddr: 0x10320, symSize: 0x60 }
+  - { offset: 0x101EE2, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption focus:]', symObjAddr: 0x1070, symBinAddr: 0x10380, symSize: 0x60 }
+  - { offset: 0x101F76, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption preferLand:]', symObjAddr: 0x10D0, symBinAddr: 0x103E0, symSize: 0x40 }
+  - { offset: 0x101FCD, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption clipToCircle:]', symObjAddr: 0x1110, symBinAddr: 0x10420, symSize: 0x60 }
+  - { offset: 0x102061, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption clipToPolygon:]', symObjAddr: 0x1170, symBinAddr: 0x10480, symSize: 0x60 }
+  - { offset: 0x1020F5, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption clipToCountry:]', symObjAddr: 0x11D0, symBinAddr: 0x104E0, symSize: 0x60 }
+  - { offset: 0x102189, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption clipToCountries:]', symObjAddr: 0x1230, symBinAddr: 0x10540, symSize: 0x60 }
+  - { offset: 0x10221D, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption clipToBoundingBox:]', symObjAddr: 0x1290, symBinAddr: 0x105A0, symSize: 0x60 }
+  - { offset: 0x1022B1, size: 0x8, addend: 0x0, symName: '+[W3wAutosuggestOption inputType:]', symObjAddr: 0x12F0, symBinAddr: 0x10600, symSize: 0x60 }
+  - { offset: 0x1023BF, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0x1350, symBinAddr: 0x10660, symSize: 0x20 }
+  - { offset: 0x102493, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption option]', symObjAddr: 0x1370, symBinAddr: 0x10680, symSize: 0x30 }
+  - { offset: 0x102521, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0x13A0, symBinAddr: 0x106B0, symSize: 0x60 }
+  - { offset: 0x1026FE, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption setOption:]', symObjAddr: 0x1400, symBinAddr: 0x10710, symSize: 0x20 }
+  - { offset: 0x10273F, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption .cxx_destruct]', symObjAddr: 0x1420, symBinAddr: 0x10730, symSize: 0x40 }
+  - { offset: 0x10283C, size: 0x8, addend: 0x0, symName: '-[W3wAutosuggestOption .cxx_construct]', symObjAddr: 0x1460, symBinAddr: 0x10770, symSize: 0x10 }
+  - { offset: 0x10476F, size: 0x8, addend: 0x0, symName: '-[W3wErrorState error]', symObjAddr: 0x0, symBinAddr: 0x10780, symSize: 0x20 }
+  - { offset: 0x1078E6, size: 0x8, addend: 0x0, symName: '-[W3wErrorState error]', symObjAddr: 0x0, symBinAddr: 0x10780, symSize: 0x20 }
+  - { offset: 0x107A2B, size: 0x8, addend: 0x0, symName: '-[W3wErrorState is_error]', symObjAddr: 0x20, symBinAddr: 0x107A0, symSize: 0x40 }
+  - { offset: 0x107BEA, size: 0x8, addend: 0x0, symName: '-[W3wErrorState description]', symObjAddr: 0x60, symBinAddr: 0x107E0, symSize: 0x90 }
+  - { offset: 0x108002, size: 0x8, addend: 0x0, symName: '-[W3wErrorState initWithCppErrorDescriptor:]', symObjAddr: 0xF0, symBinAddr: 0x10870, symSize: 0xD0 }
+  - { offset: 0x10862A, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0x1C0, symBinAddr: 0x10940, symSize: 0x40 }
+  - { offset: 0x108717, size: 0x8, addend: 0x0, symName: '-[W3wErrorState cpp_error]', symObjAddr: 0x200, symBinAddr: 0x10980, symSize: 0x30 }
+  - { offset: 0x108771, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0x230, symBinAddr: 0x109B0, symSize: 0x20 }
+  - { offset: 0x1087C9, size: 0x8, addend: 0x0, symName: '-[W3wErrorState setCpp_error:]', symObjAddr: 0x250, symBinAddr: 0x109D0, symSize: 0x20 }
+  - { offset: 0x10880A, size: 0x8, addend: 0x0, symName: '-[W3wErrorState .cxx_destruct]', symObjAddr: 0x270, symBinAddr: 0x109F0, symSize: 0x20 }
+  - { offset: 0x108A9C, size: 0x8, addend: 0x0, symName: '-[W3wErrorState .cxx_construct]', symObjAddr: 0x290, symBinAddr: 0x10A10, symSize: 0x20 }
+  - { offset: 0x10AB5F, size: 0x8, addend: 0x0, symName: '+[W3wEngineOption engineType:]', symObjAddr: 0x0, symBinAddr: 0x10A30, symSize: 0x60 }
+  - { offset: 0x10DC8B, size: 0x8, addend: 0x0, symName: '+[W3wEngineOption engineType:]', symObjAddr: 0x0, symBinAddr: 0x10A30, symSize: 0x60 }
+  - { offset: 0x10DF02, size: 0x8, addend: 0x0, symName: '-[W3wEngineOption initWithEngineType:]', symObjAddr: 0x60, symBinAddr: 0x10A90, symSize: 0x180 }
+  - { offset: 0x10E4D8, size: 0x8, addend: 0x0, symName: '-[W3wEngineOption initWithCacheSize:]', symObjAddr: 0x220, symBinAddr: 0x10C10, symSize: 0x110 }
+  - { offset: 0x10E7CF, size: 0x8, addend: 0x0, symName: ___copy_helper_atomic_property_, symObjAddr: 0x330, symBinAddr: 0x10D20, symSize: 0x20 }
+  - { offset: 0x10E8A3, size: 0x8, addend: 0x0, symName: '-[W3wEngineOption option]', symObjAddr: 0x350, symBinAddr: 0x10D40, symSize: 0x30 }
+  - { offset: 0x10E931, size: 0x8, addend: 0x0, symName: ___assign_helper_atomic_property_, symObjAddr: 0x380, symBinAddr: 0x10D70, symSize: 0x60 }
+  - { offset: 0x10EB0E, size: 0x8, addend: 0x0, symName: '-[W3wEngineOption setOption:]', symObjAddr: 0x3E0, symBinAddr: 0x10DD0, symSize: 0x20 }
+  - { offset: 0x10EB4F, size: 0x8, addend: 0x0, symName: '-[W3wEngineOption .cxx_destruct]', symObjAddr: 0x400, symBinAddr: 0x10DF0, symSize: 0x40 }
+  - { offset: 0x10EC4C, size: 0x8, addend: 0x0, symName: '-[W3wEngineOption .cxx_construct]', symObjAddr: 0x440, symBinAddr: 0x10E30, symSize: 0x10 }
+  - { offset: 0x110A73, size: 0x8, addend: 0x0, symName: '+[W3wFileInfo fileInfo:filename:]', symObjAddr: 0x0, symBinAddr: 0x10E40, symSize: 0x60 }
+  - { offset: 0x110C35, size: 0x8, addend: 0x0, symName: '+[W3wFileInfo fileInfo:filename:]', symObjAddr: 0x0, symBinAddr: 0x10E40, symSize: 0x60 }
+  - { offset: 0x110CCC, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo initWithFileInfo:filename:]', symObjAddr: 0x60, symBinAddr: 0x10EA0, symSize: 0x140 }
+  - { offset: 0x110DA0, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo timestamp]', symObjAddr: 0x1A0, symBinAddr: 0x10FE0, symSize: 0x70 }
+  - { offset: 0x110DEF, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo readCompressionMethod:flag:]', symObjAddr: 0x210, symBinAddr: 0x11050, symSize: 0x30 }
+  - { offset: 0x110E52, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo readDate:]', symObjAddr: 0x240, symBinAddr: 0x11080, symSize: 0xF0 }
+  - { offset: 0x110F70, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo filename]', symObjAddr: 0x330, symBinAddr: 0x11170, symSize: 0x20 }
+  - { offset: 0x110FA7, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo CRC]', symObjAddr: 0x350, symBinAddr: 0x11190, symSize: 0x10 }
+  - { offset: 0x110FDC, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo uncompressedSize]', symObjAddr: 0x360, symBinAddr: 0x111A0, symSize: 0x10 }
+  - { offset: 0x111011, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo compressedSize]', symObjAddr: 0x370, symBinAddr: 0x111B0, symSize: 0x10 }
+  - { offset: 0x111046, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo isEncryptedWithPassword]', symObjAddr: 0x380, symBinAddr: 0x111C0, symSize: 0x10 }
+  - { offset: 0x11107B, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo isDirectory]', symObjAddr: 0x390, symBinAddr: 0x111D0, symSize: 0x10 }
+  - { offset: 0x1110B0, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo compressionMethod]', symObjAddr: 0x3A0, symBinAddr: 0x111E0, symSize: 0x10 }
+  - { offset: 0x1110E5, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo zipTMUDate]', symObjAddr: 0x3B0, symBinAddr: 0x111F0, symSize: 0x30 }
+  - { offset: 0x11111C, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo setZipTMUDate:]', symObjAddr: 0x3E0, symBinAddr: 0x11220, symSize: 0x20 }
+  - { offset: 0x11115C, size: 0x8, addend: 0x0, symName: '-[W3wFileInfo .cxx_destruct]', symObjAddr: 0x400, symBinAddr: 0x11240, symSize: 0x28 }
+  - { offset: 0x111301, size: 0x8, addend: 0x0, symName: '-[W3wDistance initWithMeters:]', symObjAddr: 0x0, symBinAddr: 0x11270, symSize: 0x80 }
+  - { offset: 0x11429A, size: 0x8, addend: 0x0, symName: '-[W3wDistance initWithMeters:]', symObjAddr: 0x0, symBinAddr: 0x11270, symSize: 0x80 }
+  - { offset: 0x114326, size: 0x8, addend: 0x0, symName: '-[W3wDistance initWithKilometers:]', symObjAddr: 0x80, symBinAddr: 0x112F0, symSize: 0x80 }
+  - { offset: 0x1143C7, size: 0x8, addend: 0x0, symName: '-[W3wDistance initWithMiles:]', symObjAddr: 0x100, symBinAddr: 0x11370, symSize: 0x80 }
+  - { offset: 0x114468, size: 0x8, addend: 0x0, symName: '-[W3wDistance initWithYards:]', symObjAddr: 0x180, symBinAddr: 0x113F0, symSize: 0x80 }
+  - { offset: 0x1144F5, size: 0x8, addend: 0x0, symName: '-[W3wDistance initWithCppDistance:]', symObjAddr: 0x200, symBinAddr: 0x11470, symSize: 0x80 }
+  - { offset: 0x11456D, size: 0x8, addend: 0x0, symName: '+[W3wDistance meters:]', symObjAddr: 0x280, symBinAddr: 0x114F0, symSize: 0x40 }
+  - { offset: 0x1145C6, size: 0x8, addend: 0x0, symName: '-[W3wDistance meters]', symObjAddr: 0x2C0, symBinAddr: 0x11530, symSize: 0x20 }
+  - { offset: 0x11462B, size: 0x8, addend: 0x0, symName: '-[W3wDistance kilometers]', symObjAddr: 0x2E0, symBinAddr: 0x11550, symSize: 0x20 }
+  - { offset: 0x1146A2, size: 0x8, addend: 0x0, symName: '-[W3wDistance miles]', symObjAddr: 0x300, symBinAddr: 0x11570, symSize: 0x20 }
+  - { offset: 0x114719, size: 0x8, addend: 0x0, symName: '-[W3wDistance yards]', symObjAddr: 0x320, symBinAddr: 0x11590, symSize: 0x20 }
+  - { offset: 0x11477A, size: 0x8, addend: 0x0, symName: '-[W3wDistance description]', symObjAddr: 0x340, symBinAddr: 0x115B0, symSize: 0x40 }
+  - { offset: 0x1147D2, size: 0x8, addend: 0x0, symName: '-[W3wDistance distance]', symObjAddr: 0x380, symBinAddr: 0x115F0, symSize: 0x10 }
+  - { offset: 0x114807, size: 0x8, addend: 0x0, symName: '-[W3wDistance setDistance:]', symObjAddr: 0x390, symBinAddr: 0x11600, symSize: 0x10 }
+  - { offset: 0x11487D, size: 0x8, addend: 0x0, symName: '-[W3wDistance .cxx_construct]', symObjAddr: 0x3A0, symBinAddr: 0x11610, symSize: 0x11 }
+  - { offset: 0x116676, size: 0x8, addend: 0x0, symName: _w3w_unzOpen2, symObjAddr: 0x0, symBinAddr: 0x11630, symSize: 0x50 }
+  - { offset: 0x11668F, size: 0x8, addend: 0x0, symName: _w3w_unz_copyright, symObjAddr: 0x36C0, symBinAddr: 0xCBB40, symSize: 0x0 }
+  - { offset: 0x116CFF, size: 0x8, addend: 0x0, symName: _w3w_unzOpen2, symObjAddr: 0x0, symBinAddr: 0x11630, symSize: 0x50 }
+  - { offset: 0x116E47, size: 0x8, addend: 0x0, symName: _w3w_unzOpenInternal, symObjAddr: 0x50, symBinAddr: 0x11680, symSize: 0xA70 }
+  - { offset: 0x117F2C, size: 0x8, addend: 0x0, symName: _w3w_unz64local_getLong, symObjAddr: 0x3390, symBinAddr: 0x149C0, symSize: 0x120 }
+  - { offset: 0x11814C, size: 0x8, addend: 0x0, symName: _w3w_unz64local_GetCurrentFileInfoInternal, symObjAddr: 0xE40, symBinAddr: 0x12470, symSize: 0xBB0 }
+  - { offset: 0x1191FB, size: 0x8, addend: 0x0, symName: _w3w_unz64local_getLong64, symObjAddr: 0x34B0, symBinAddr: 0x14AE0, symSize: 0x1F1 }
+  - { offset: 0x1195C6, size: 0x8, addend: 0x0, symName: _w3w_unzOpen2_64, symObjAddr: 0xAC0, symBinAddr: 0x120F0, symSize: 0x60 }
+  - { offset: 0x119650, size: 0x8, addend: 0x0, symName: _w3w_unzOpen, symObjAddr: 0xB20, symBinAddr: 0x12150, symSize: 0x10 }
+  - { offset: 0x119698, size: 0x8, addend: 0x0, symName: _w3w_unw3w_ZOPEN64, symObjAddr: 0xB30, symBinAddr: 0x12160, symSize: 0x10 }
+  - { offset: 0x119723, size: 0x8, addend: 0x0, symName: _w3w_unzClose, symObjAddr: 0xB40, symBinAddr: 0x12170, symSize: 0xA0 }
+  - { offset: 0x11980B, size: 0x8, addend: 0x0, symName: _w3w_unzCloseCurrentFile, symObjAddr: 0xBE0, symBinAddr: 0x12210, symSize: 0xA0 }
+  - { offset: 0x119882, size: 0x8, addend: 0x0, symName: _w3w_unzGetGlobalInfo, symObjAddr: 0xC80, symBinAddr: 0x122B0, symSize: 0x30 }
+  - { offset: 0x1198CD, size: 0x8, addend: 0x0, symName: _w3w_unzGetGlobalInfo64, symObjAddr: 0xCB0, symBinAddr: 0x122E0, symSize: 0x30 }
+  - { offset: 0x119918, size: 0x8, addend: 0x0, symName: _w3w_unzGetGlobalComment, symObjAddr: 0xCE0, symBinAddr: 0x12310, symSize: 0xB0 }
+  - { offset: 0x1199B9, size: 0x8, addend: 0x0, symName: _w3w_unzGetCurrentFileInfo, symObjAddr: 0xD90, symBinAddr: 0x123C0, symSize: 0xB0 }
+  - { offset: 0x119AED, size: 0x8, addend: 0x0, symName: _w3w_unzGetCurrentFileInfo64, symObjAddr: 0x19F0, symBinAddr: 0x13020, symSize: 0x30 }
+  - { offset: 0x119D16, size: 0x8, addend: 0x0, symName: _w3w_unzOpenCurrentFile3, symObjAddr: 0x1A20, symBinAddr: 0x13050, symSize: 0x8F0 }
+  - { offset: 0x11A731, size: 0x8, addend: 0x0, symName: _init_keys, symObjAddr: 0x2310, symBinAddr: 0x13940, symSize: 0xA0 }
+  - { offset: 0x11A7A4, size: 0x8, addend: 0x0, symName: _w3w_unzOpenCurrentFile, symObjAddr: 0x23B0, symBinAddr: 0x139E0, symSize: 0x20 }
+  - { offset: 0x11A7FE, size: 0x8, addend: 0x0, symName: _w3w_unzOpenCurrentFilePassword, symObjAddr: 0x23D0, symBinAddr: 0x13A00, symSize: 0x20 }
+  - { offset: 0x11A86B, size: 0x8, addend: 0x0, symName: _w3w_unzOpenCurrentFile2, symObjAddr: 0x23F0, symBinAddr: 0x13A20, symSize: 0x10 }
+  - { offset: 0x11A8F8, size: 0x8, addend: 0x0, symName: _w3w_unzReadCurrentFile, symObjAddr: 0x2400, symBinAddr: 0x13A30, symSize: 0x510 }
+  - { offset: 0x11ABDA, size: 0x8, addend: 0x0, symName: _w3w_unzGetCurrentFileZStreamPos64, symObjAddr: 0x2910, symBinAddr: 0x13F40, symSize: 0x30 }
+  - { offset: 0x11AC14, size: 0x8, addend: 0x0, symName: _w3w_unzGetLocalExtrafield, symObjAddr: 0x2940, symBinAddr: 0x13F70, symSize: 0xD0 }
+  - { offset: 0x11ACC6, size: 0x8, addend: 0x0, symName: _w3w_unzGoToFirstFile2, symObjAddr: 0x2A10, symBinAddr: 0x14040, symSize: 0xB0 }
+  - { offset: 0x11AD55, size: 0x8, addend: 0x0, symName: _w3w_unzGoToFirstFile, symObjAddr: 0x2AC0, symBinAddr: 0x140F0, symSize: 0x70 }
+  - { offset: 0x11AD77, size: 0x8, addend: 0x0, symName: _w3w_unzGoToFirstFile, symObjAddr: 0x2AC0, symBinAddr: 0x140F0, symSize: 0x70 }
+  - { offset: 0x11ADFB, size: 0x8, addend: 0x0, symName: _w3w_unzGoToNextFile2, symObjAddr: 0x2B30, symBinAddr: 0x14160, symSize: 0x100 }
+  - { offset: 0x11AF2A, size: 0x8, addend: 0x0, symName: _w3w_unzGoToNextFile, symObjAddr: 0x2C30, symBinAddr: 0x14260, symSize: 0xC0 }
+  - { offset: 0x11AF5A, size: 0x8, addend: 0x0, symName: _w3w_unzGoToNextFile, symObjAddr: 0x2C30, symBinAddr: 0x14260, symSize: 0xC0 }
+  - { offset: 0x11AFF5, size: 0x8, addend: 0x0, symName: _w3w_unzLocateFile, symObjAddr: 0x2CF0, symBinAddr: 0x14320, symSize: 0x240 }
+  - { offset: 0x11B278, size: 0x8, addend: 0x0, symName: _w3w_unzGetFilePos, symObjAddr: 0x2F30, symBinAddr: 0x14560, symSize: 0x40 }
+  - { offset: 0x11B2D3, size: 0x8, addend: 0x0, symName: _w3w_unzGetFilePos, symObjAddr: 0x2F30, symBinAddr: 0x14560, symSize: 0x40 }
+  - { offset: 0x11B2F9, size: 0x8, addend: 0x0, symName: _w3w_unzGetFilePos64, symObjAddr: 0x2F70, symBinAddr: 0x145A0, symSize: 0x40 }
+  - { offset: 0x11B375, size: 0x8, addend: 0x0, symName: _w3w_unzGoToFilePos, symObjAddr: 0x2FB0, symBinAddr: 0x145E0, symSize: 0x70 }
+  - { offset: 0x11B416, size: 0x8, addend: 0x0, symName: _w3w_unzGoToFilePos64, symObjAddr: 0x3020, symBinAddr: 0x14650, symSize: 0x70 }
+  - { offset: 0x11B49D, size: 0x8, addend: 0x0, symName: _w3w_unzGetOffset, symObjAddr: 0x3090, symBinAddr: 0x146C0, symSize: 0x40 }
+  - { offset: 0x11B4F8, size: 0x8, addend: 0x0, symName: _w3w_unzGetOffset64, symObjAddr: 0x30D0, symBinAddr: 0x14700, symSize: 0x40 }
+  - { offset: 0x11B562, size: 0x8, addend: 0x0, symName: _w3w_unzSetOffset, symObjAddr: 0x3110, symBinAddr: 0x14740, symSize: 0x70 }
+  - { offset: 0x11B5A3, size: 0x8, addend: 0x0, symName: _w3w_unzSetOffset, symObjAddr: 0x3110, symBinAddr: 0x14740, symSize: 0x70 }
+  - { offset: 0x11B600, size: 0x8, addend: 0x0, symName: _w3w_unzSetOffset64, symObjAddr: 0x3180, symBinAddr: 0x147B0, symSize: 0x70 }
+  - { offset: 0x11B65E, size: 0x8, addend: 0x0, symName: _w3w_unztell, symObjAddr: 0x31F0, symBinAddr: 0x14820, symSize: 0x30 }
+  - { offset: 0x11B69A, size: 0x8, addend: 0x0, symName: _w3w_unw3w_ZTELL64, symObjAddr: 0x3220, symBinAddr: 0x14850, symSize: 0x30 }
+  - { offset: 0x11B6D6, size: 0x8, addend: 0x0, symName: _w3w_unzseek, symObjAddr: 0x3250, symBinAddr: 0x14880, symSize: 0x10 }
+  - { offset: 0x11B746, size: 0x8, addend: 0x0, symName: _w3w_unw3w_ZSEEK64, symObjAddr: 0x3260, symBinAddr: 0x14890, symSize: 0x100 }
+  - { offset: 0x11B7E6, size: 0x8, addend: 0x0, symName: _w3w_unzeof, symObjAddr: 0x3360, symBinAddr: 0x14990, symSize: 0x30 }
+  - { offset: 0x11BA3C, size: 0x8, addend: 0x0, symName: '+[W3wArchive zipArchiveAtPath:]', symObjAddr: 0x0, symBinAddr: 0x14CE0, symSize: 0x50 }
+  - { offset: 0x11BA55, size: 0x8, addend: 0x0, symName: _UZKErrorDomain, symObjAddr: 0xA588, symBinAddr: 0x1187D8, symSize: 0x0 }
+  - { offset: 0x11BA70, size: 0x8, addend: 0x0, symName: __resources, symObjAddr: 0x27678, symBinAddr: 0x1194B8, symSize: 0x0 }
+  - { offset: 0x11BA7F, size: 0x8, addend: 0x0, symName: '+[W3wArchive initialize]', symObjAddr: 0x1A0, symBinAddr: 0x14E80, symSize: 0x30 }
+  - { offset: 0x11BAA5, size: 0x8, addend: 0x0, symName: _initialize.onceToken, symObjAddr: 0x27680, symBinAddr: 0x1194C0, symSize: 0x0 }
+  - { offset: 0x11BD84, size: 0x8, addend: 0x0, symName: '+[W3wArchive zipArchiveAtPath:]', symObjAddr: 0x0, symBinAddr: 0x14CE0, symSize: 0x50 }
+  - { offset: 0x11BE0A, size: 0x8, addend: 0x0, symName: '+[W3wArchive zipArchiveAtURL:]', symObjAddr: 0x50, symBinAddr: 0x14D30, symSize: 0x50 }
+  - { offset: 0x11BE90, size: 0x8, addend: 0x0, symName: '+[W3wArchive zipArchiveAtPath:password:]', symObjAddr: 0xA0, symBinAddr: 0x14D80, symSize: 0x80 }
+  - { offset: 0x11BF55, size: 0x8, addend: 0x0, symName: '+[W3wArchive zipArchiveAtURL:password:]', symObjAddr: 0x120, symBinAddr: 0x14E00, symSize: 0x80 }
+  - { offset: 0x11C05A, size: 0x8, addend: 0x0, symName: '___24+[W3wArchive initialize]_block_invoke', symObjAddr: 0x1D0, symBinAddr: 0x14EB0, symSize: 0xC0 }
+  - { offset: 0x11C114, size: 0x8, addend: 0x0, symName: '-[W3wArchive init]', symObjAddr: 0x290, symBinAddr: 0x14F70, symSize: 0x10 }
+  - { offset: 0x11C147, size: 0x8, addend: 0x0, symName: '-[W3wArchive initWithPath:error:]', symObjAddr: 0x2A0, symBinAddr: 0x14F80, symSize: 0x60 }
+  - { offset: 0x11C1D9, size: 0x8, addend: 0x0, symName: '-[W3wArchive initWithURL:error:]', symObjAddr: 0x300, symBinAddr: 0x14FE0, symSize: 0x20 }
+  - { offset: 0x11C251, size: 0x8, addend: 0x0, symName: '-[W3wArchive initWithPath:password:error:]', symObjAddr: 0x320, symBinAddr: 0x15000, symSize: 0x90 }
+  - { offset: 0x11C325, size: 0x8, addend: 0x0, symName: '-[W3wArchive initWithURL:password:error:]', symObjAddr: 0x3B0, symBinAddr: 0x15090, symSize: 0x20 }
+  - { offset: 0x11C3B3, size: 0x8, addend: 0x0, symName: '-[W3wArchive initWithFile:error:]', symObjAddr: 0x3D0, symBinAddr: 0x150B0, symSize: 0x20 }
+  - { offset: 0x11C433, size: 0x8, addend: 0x0, symName: '-[W3wArchive initWithFile:password:error:]', symObjAddr: 0x3F0, symBinAddr: 0x150D0, symSize: 0x190 }
+  - { offset: 0x11C5D2, size: 0x8, addend: 0x0, symName: '-[W3wArchive fileURL]', symObjAddr: 0x580, symBinAddr: 0x15260, symSize: 0x1F0 }
+  - { offset: 0x11C7AD, size: 0x8, addend: 0x0, symName: '-[W3wArchive filename]', symObjAddr: 0x770, symBinAddr: 0x15450, symSize: 0x60 }
+  - { offset: 0x11C820, size: 0x8, addend: 0x0, symName: '-[W3wArchive comment]', symObjAddr: 0x7D0, symBinAddr: 0x154B0, symSize: 0x60 }
+  - { offset: 0x11C884, size: 0x8, addend: 0x0, symName: '-[W3wArchive setComment:]', symObjAddr: 0x830, symBinAddr: 0x15510, symSize: 0xB0 }
+  - { offset: 0x11C987, size: 0x8, addend: 0x0, symName: '+[W3wArchive pathIsAZip:]', symObjAddr: 0x8E0, symBinAddr: 0x155C0, symSize: 0x180 }
+  - { offset: 0x11CA97, size: 0x8, addend: 0x0, symName: '+[W3wArchive urlIsAZip:]', symObjAddr: 0xA60, symBinAddr: 0x15740, symSize: 0xB0 }
+  - { offset: 0x11CB51, size: 0x8, addend: 0x0, symName: '-[W3wArchive listFilenames:]', symObjAddr: 0xB10, symBinAddr: 0x157F0, symSize: 0x60 }
+  - { offset: 0x11CBD7, size: 0x8, addend: 0x0, symName: '-[W3wArchive listFileInfo:]', symObjAddr: 0xB70, symBinAddr: 0x15850, symSize: 0x180 }
+  - { offset: 0x11CD5B, size: 0x8, addend: 0x0, symName: '___27-[W3wArchive listFileInfo:]_block_invoke', symObjAddr: 0xCF0, symBinAddr: 0x159D0, symSize: 0x2B0 }
+  - { offset: 0x11D061, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0xFA0, symBinAddr: 0x15C80, symSize: 0x30 }
+  - { offset: 0x11D0A2, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0xFD0, symBinAddr: 0x15CB0, symSize: 0x30 }
+  - { offset: 0x11D0D9, size: 0x8, addend: 0x0, symName: '-[W3wArchive extractFilesTo:overwrite:progress:error:]', symObjAddr: 0x1000, symBinAddr: 0x15CE0, symSize: 0x2C0 }
+  - { offset: 0x11D3AA, size: 0x8, addend: 0x0, symName: '___54-[W3wArchive extractFilesTo:overwrite:progress:error:]_block_invoke', symObjAddr: 0x12C0, symBinAddr: 0x15FA0, symSize: 0xC10 }
+  - { offset: 0x11D951, size: 0x8, addend: 0x0, symName: '___54-[W3wArchive extractFilesTo:overwrite:progress:error:]_block_invoke_2', symObjAddr: 0x1ED0, symBinAddr: 0x16BB0, symSize: 0xC0 }
+  - { offset: 0x11DA5A, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56b64r, symObjAddr: 0x1F90, symBinAddr: 0x16C70, symSize: 0x60 }
+  - { offset: 0x11DAA7, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64r, symObjAddr: 0x1FF0, symBinAddr: 0x16CD0, symSize: 0x50 }
+  - { offset: 0x11DAF6, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72b80r, symObjAddr: 0x2040, symBinAddr: 0x16D20, symSize: 0x70 }
+  - { offset: 0x11DB5B, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s80r, symObjAddr: 0x20B0, symBinAddr: 0x16D90, symSize: 0x50 }
+  - { offset: 0x11DBC2, size: 0x8, addend: 0x0, symName: '-[W3wArchive extractData:progress:error:]', symObjAddr: 0x2100, symBinAddr: 0x16DE0, symSize: 0x90 }
+  - { offset: 0x11DC82, size: 0x8, addend: 0x0, symName: '-[W3wArchive extractDataFromFile:progress:error:]', symObjAddr: 0x2190, symBinAddr: 0x16E70, symSize: 0x140 }
+  - { offset: 0x11DE0A, size: 0x8, addend: 0x0, symName: '___49-[W3wArchive extractDataFromFile:progress:error:]_block_invoke', symObjAddr: 0x22D0, symBinAddr: 0x16FB0, symSize: 0x60 }
+  - { offset: 0x11DEC6, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x2330, symBinAddr: 0x17010, symSize: 0x30 }
+  - { offset: 0x11DEFB, size: 0x8, addend: 0x0, symName: '-[W3wArchive performOnFilesInArchive:error:]', symObjAddr: 0x2360, symBinAddr: 0x17040, symSize: 0x210 }
+  - { offset: 0x11E0DF, size: 0x8, addend: 0x0, symName: '___44-[W3wArchive performOnFilesInArchive:error:]_block_invoke', symObjAddr: 0x2570, symBinAddr: 0x17250, symSize: 0x140 }
+  - { offset: 0x11E1DF, size: 0x8, addend: 0x0, symName: '-[W3wArchive performOnDataInArchive:error:]', symObjAddr: 0x26B0, symBinAddr: 0x17390, symSize: 0xA0 }
+  - { offset: 0x11E2A4, size: 0x8, addend: 0x0, symName: '___43-[W3wArchive performOnDataInArchive:error:]_block_invoke', symObjAddr: 0x2750, symBinAddr: 0x17430, symSize: 0x1F0 }
+  - { offset: 0x11E49D, size: 0x8, addend: 0x0, symName: '-[W3wArchive extractBufferedDataFromFile:error:action:]', symObjAddr: 0x2940, symBinAddr: 0x17620, symSize: 0xD0 }
+  - { offset: 0x11E5D6, size: 0x8, addend: 0x0, symName: '___55-[W3wArchive extractBufferedDataFromFile:error:action:]_block_invoke', symObjAddr: 0x2A10, symBinAddr: 0x176F0, symSize: 0x440 }
+  - { offset: 0x11E963, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b, symObjAddr: 0x2E50, symBinAddr: 0x17B30, symSize: 0x50 }
+  - { offset: 0x11E9A4, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x2EA0, symBinAddr: 0x17B80, symSize: 0x30 }
+  - { offset: 0x11E9E7, size: 0x8, addend: 0x0, symName: '-[W3wArchive isPasswordProtected]', symObjAddr: 0x2ED0, symBinAddr: 0x17BB0, symSize: 0x1D0 }
+  - { offset: 0x11EB2E, size: 0x8, addend: 0x0, symName: '-[W3wArchive validatePassword]', symObjAddr: 0x30A0, symBinAddr: 0x17D80, symSize: 0x1A0 }
+  - { offset: 0x11ECC7, size: 0x8, addend: 0x0, symName: '___30-[W3wArchive validatePassword]_block_invoke', symObjAddr: 0x3240, symBinAddr: 0x17F20, symSize: 0xB0 }
+  - { offset: 0x11EDD3, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeData:filePath:error:]', symObjAddr: 0x32F0, symBinAddr: 0x17FD0, symSize: 0x30 }
+  - { offset: 0x11EE70, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeData:filePath:progress:error:]', symObjAddr: 0x3320, symBinAddr: 0x18000, symSize: 0x30 }
+  - { offset: 0x11EF1E, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeData:filePath:fileDate:progress:error:]', symObjAddr: 0x3350, symBinAddr: 0x18030, symSize: 0x30 }
+  - { offset: 0x11EFDE, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeData:filePath:fileDate:compressionMethod:password:progress:error:]', symObjAddr: 0x3380, symBinAddr: 0x18060, symSize: 0x40 }
+  - { offset: 0x11F0BA, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeData:filePath:fileDate:compressionMethod:password:overwrite:progress:error:]', symObjAddr: 0x33C0, symBinAddr: 0x180A0, symSize: 0x1D0 }
+  - { offset: 0x11F37C, size: 0x8, addend: 0x0, symName: '___94-[W3wArchive writeData:filePath:fileDate:compressionMethod:password:overwrite:progress:error:]_block_invoke', symObjAddr: 0x3590, symBinAddr: 0x18270, symSize: 0x150 }
+  - { offset: 0x11F535, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeIntoBuffer:error:block:]', symObjAddr: 0x36E0, symBinAddr: 0x183C0, symSize: 0x40 }
+  - { offset: 0x11F5D0, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeIntoBuffer:fileDate:error:block:]', symObjAddr: 0x3720, symBinAddr: 0x18400, symSize: 0x40 }
+  - { offset: 0x11F67E, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeIntoBuffer:fileDate:compressionMethod:error:block:]', symObjAddr: 0x3760, symBinAddr: 0x18440, symSize: 0x40 }
+  - { offset: 0x11F73D, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeIntoBuffer:fileDate:compressionMethod:overwrite:error:block:]', symObjAddr: 0x37A0, symBinAddr: 0x18480, symSize: 0x30 }
+  - { offset: 0x11F80E, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeIntoBuffer:fileDate:compressionMethod:overwrite:CRC:error:block:]', symObjAddr: 0x37D0, symBinAddr: 0x184B0, symSize: 0x40 }
+  - { offset: 0x11F8EF, size: 0x8, addend: 0x0, symName: '-[W3wArchive writeIntoBuffer:fileDate:compressionMethod:overwrite:CRC:password:error:block:]', symObjAddr: 0x3810, symBinAddr: 0x184F0, symSize: 0xD0 }
+  - { offset: 0x11FA23, size: 0x8, addend: 0x0, symName: '___92-[W3wArchive writeIntoBuffer:fileDate:compressionMethod:overwrite:CRC:password:error:block:]_block_invoke', symObjAddr: 0x38E0, symBinAddr: 0x185C0, symSize: 0x1F0 }
+  - { offset: 0x11FBE0, size: 0x8, addend: 0x0, symName: '___92-[W3wArchive writeIntoBuffer:fileDate:compressionMethod:overwrite:CRC:password:error:block:]_block_invoke_2', symObjAddr: 0x3AD0, symBinAddr: 0x187B0, symSize: 0x80 }
+  - { offset: 0x11FCD0, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40r, symObjAddr: 0x3B50, symBinAddr: 0x18830, symSize: 0x30 }
+  - { offset: 0x11FD05, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40r, symObjAddr: 0x3B80, symBinAddr: 0x18860, symSize: 0x30 }
+  - { offset: 0x11FD30, size: 0x8, addend: 0x0, symName: '-[W3wArchive deleteFile:error:]', symObjAddr: 0x3BB0, symBinAddr: 0x18890, symSize: 0x16C0 }
+  - { offset: 0x1213E8, size: 0x8, addend: 0x0, symName: '-[W3wArchive performActionWithArchiveOpen:inMode:error:]', symObjAddr: 0x5270, symBinAddr: 0x19F50, symSize: 0x2F0 }
+  - { offset: 0x1215EE, size: 0x8, addend: 0x0, symName: '-[W3wArchive performWriteAction:filePath:fileDate:compressionMethod:password:overwrite:CRC:error:]', symObjAddr: 0x5560, symBinAddr: 0x1A240, symSize: 0x310 }
+  - { offset: 0x12193C, size: 0x8, addend: 0x0, symName: '___98-[W3wArchive performWriteAction:filePath:fileDate:compressionMethod:password:overwrite:CRC:error:]_block_invoke', symObjAddr: 0x5870, symBinAddr: 0x1A550, symSize: 0x70 }
+  - { offset: 0x1219D9, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x58E0, symBinAddr: 0x1A5C0, symSize: 0x10 }
+  - { offset: 0x121A0C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x58F0, symBinAddr: 0x1A5D0, symSize: 0x10 }
+  - { offset: 0x121A37, size: 0x8, addend: 0x0, symName: '___98-[W3wArchive performWriteAction:filePath:fileDate:compressionMethod:password:overwrite:CRC:error:]_block_invoke.332', symObjAddr: 0x5900, symBinAddr: 0x1A5E0, symSize: 0x2E0 }
+  - { offset: 0x121D74, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64b, symObjAddr: 0x5BE0, symBinAddr: 0x1A8C0, symSize: 0x60 }
+  - { offset: 0x121DCD, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s, symObjAddr: 0x5C40, symBinAddr: 0x1A920, symSize: 0x40 }
+  - { offset: 0x121E28, size: 0x8, addend: 0x0, symName: '-[W3wArchive openFile:inMode:withPassword:error:]', symObjAddr: 0x5C80, symBinAddr: 0x1A960, symSize: 0x9F0 }
+  - { offset: 0x122693, size: 0x8, addend: 0x0, symName: '-[W3wArchive closeFile:inMode:]', symObjAddr: 0x6670, symBinAddr: 0x1B350, symSize: 0x2E0 }
+  - { offset: 0x12292A, size: 0x8, addend: 0x0, symName: '-[W3wArchive currentFileInZipInfo:]', symObjAddr: 0x6950, symBinAddr: 0x1B630, symSize: 0x190 }
+  - { offset: 0x122A7C, size: 0x8, addend: 0x0, symName: '-[W3wArchive locateFileInZip:error:]', symObjAddr: 0x6AE0, symBinAddr: 0x1B7C0, symSize: 0x2C0 }
+  - { offset: 0x122CDD, size: 0x8, addend: 0x0, symName: '-[W3wArchive openFile:]', symObjAddr: 0x6DA0, symBinAddr: 0x1BA80, symSize: 0x2D0 }
+  - { offset: 0x122EF5, size: 0x8, addend: 0x0, symName: '-[W3wArchive readFile:length:error:]', symObjAddr: 0x7070, symBinAddr: 0x1BD50, symSize: 0x1B0 }
+  - { offset: 0x1230AC, size: 0x8, addend: 0x0, symName: '-[W3wArchive readGlobalComment]', symObjAddr: 0x7220, symBinAddr: 0x1BF00, symSize: 0x1F0 }
+  - { offset: 0x12320D, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x7410, symBinAddr: 0x1C0F0, symSize: 0x20 }
+  - { offset: 0x123232, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x7430, symBinAddr: 0x1C110, symSize: 0x10 }
+  - { offset: 0x12325D, size: 0x8, addend: 0x0, symName: '___31-[W3wArchive readGlobalComment]_block_invoke', symObjAddr: 0x7440, symBinAddr: 0x1C120, symSize: 0x230 }
+  - { offset: 0x1234E6, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r40w, symObjAddr: 0x7670, symBinAddr: 0x1C350, symSize: 0x40 }
+  - { offset: 0x12350F, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32r40w, symObjAddr: 0x76B0, symBinAddr: 0x1C390, symSize: 0x30 }
+  - { offset: 0x12352E, size: 0x8, addend: 0x0, symName: '-[W3wArchive storeFileBookmark:error:]', symObjAddr: 0x76E0, symBinAddr: 0x1C3C0, symSize: 0xB0 }
+  - { offset: 0x1235F4, size: 0x8, addend: 0x0, symName: '+[W3wArchive figureOutCString:]', symObjAddr: 0x7790, symBinAddr: 0x1C470, symSize: 0xD0 }
+  - { offset: 0x1236A2, size: 0x8, addend: 0x0, symName: '+[W3wArchive errorNameForErrorCode:]', symObjAddr: 0x7860, symBinAddr: 0x1C540, symSize: 0x4A0 }
+  - { offset: 0x123730, size: 0x8, addend: 0x0, symName: '+[W3wArchive zipFileInfoForDate:]', symObjAddr: 0x7D00, symBinAddr: 0x1C9E0, symSize: 0x130 }
+  - { offset: 0x12388D, size: 0x8, addend: 0x0, symName: '-[W3wArchive assignError:code:detail:]', symObjAddr: 0x7E30, symBinAddr: 0x1CB10, symSize: 0x20 }
+  - { offset: 0x123923, size: 0x8, addend: 0x0, symName: '-[W3wArchive assignError:code:detail:underlyer:]', symObjAddr: 0x7E50, symBinAddr: 0x1CB30, symSize: 0x2D0 }
+  - { offset: 0x123B59, size: 0x8, addend: 0x0, symName: '-[W3wArchive isDeflate64:]', symObjAddr: 0x8120, symBinAddr: 0x1CE00, symSize: 0x10 }
+  - { offset: 0x123B9D, size: 0x8, addend: 0x0, symName: '-[W3wArchive password]', symObjAddr: 0x8130, symBinAddr: 0x1CE10, symSize: 0x20 }
+  - { offset: 0x123BD4, size: 0x8, addend: 0x0, symName: '-[W3wArchive setPassword:]', symObjAddr: 0x8150, symBinAddr: 0x1CE30, symSize: 0x10 }
+  - { offset: 0x123C13, size: 0x8, addend: 0x0, symName: '-[W3wArchive fileBookmark]', symObjAddr: 0x8160, symBinAddr: 0x1CE40, symSize: 0x20 }
+  - { offset: 0x123C4A, size: 0x8, addend: 0x0, symName: '-[W3wArchive setFileBookmark:]', symObjAddr: 0x8180, symBinAddr: 0x1CE60, symSize: 0x10 }
+  - { offset: 0x123C89, size: 0x8, addend: 0x0, symName: '-[W3wArchive fallbackURL]', symObjAddr: 0x8190, symBinAddr: 0x1CE70, symSize: 0x20 }
+  - { offset: 0x123CC0, size: 0x8, addend: 0x0, symName: '-[W3wArchive setFallbackURL:]', symObjAddr: 0x81B0, symBinAddr: 0x1CE90, symSize: 0x10 }
+  - { offset: 0x123CFF, size: 0x8, addend: 0x0, symName: '-[W3wArchive openCount]', symObjAddr: 0x81C0, symBinAddr: 0x1CEA0, symSize: 0x10 }
+  - { offset: 0x123D34, size: 0x8, addend: 0x0, symName: '-[W3wArchive setOpenCount:]', symObjAddr: 0x81D0, symBinAddr: 0x1CEB0, symSize: 0x10 }
+  - { offset: 0x123D71, size: 0x8, addend: 0x0, symName: '-[W3wArchive mode]', symObjAddr: 0x81E0, symBinAddr: 0x1CEC0, symSize: 0x10 }
+  - { offset: 0x123DA6, size: 0x8, addend: 0x0, symName: '-[W3wArchive setMode:]', symObjAddr: 0x81F0, symBinAddr: 0x1CED0, symSize: 0x10 }
+  - { offset: 0x123DE3, size: 0x8, addend: 0x0, symName: '-[W3wArchive zipFile]', symObjAddr: 0x8200, symBinAddr: 0x1CEE0, symSize: 0x10 }
+  - { offset: 0x123E18, size: 0x8, addend: 0x0, symName: '-[W3wArchive setZipFile:]', symObjAddr: 0x8210, symBinAddr: 0x1CEF0, symSize: 0x10 }
+  - { offset: 0x123E55, size: 0x8, addend: 0x0, symName: '-[W3wArchive w3w_unzFile]', symObjAddr: 0x8220, symBinAddr: 0x1CF00, symSize: 0x10 }
+  - { offset: 0x123E8A, size: 0x8, addend: 0x0, symName: '-[W3wArchive setW3w_unzFile:]', symObjAddr: 0x8230, symBinAddr: 0x1CF10, symSize: 0x10 }
+  - { offset: 0x123EC7, size: 0x8, addend: 0x0, symName: '-[W3wArchive archiveContents]', symObjAddr: 0x8240, symBinAddr: 0x1CF20, symSize: 0x20 }
+  - { offset: 0x123EFE, size: 0x8, addend: 0x0, symName: '-[W3wArchive setArchiveContents:]', symObjAddr: 0x8260, symBinAddr: 0x1CF40, symSize: 0x10 }
+  - { offset: 0x123F3D, size: 0x8, addend: 0x0, symName: '-[W3wArchive threadLock]', symObjAddr: 0x8270, symBinAddr: 0x1CF50, symSize: 0x20 }
+  - { offset: 0x123F74, size: 0x8, addend: 0x0, symName: '-[W3wArchive setThreadLock:]', symObjAddr: 0x8290, symBinAddr: 0x1CF70, symSize: 0x10 }
+  - { offset: 0x123FB3, size: 0x8, addend: 0x0, symName: '-[W3wArchive commentRetrieved]', symObjAddr: 0x82A0, symBinAddr: 0x1CF80, symSize: 0x10 }
+  - { offset: 0x123FE8, size: 0x8, addend: 0x0, symName: '-[W3wArchive setCommentRetrieved:]', symObjAddr: 0x82B0, symBinAddr: 0x1CF90, symSize: 0x10 }
+  - { offset: 0x124025, size: 0x8, addend: 0x0, symName: '-[W3wArchive .cxx_destruct]', symObjAddr: 0x82C0, symBinAddr: 0x1CFA0, symSize: 0x54 }
+  - { offset: 0x1281B6, size: 0x8, addend: 0x0, symName: '-[W3wCircle initWithCentre:radius:error:]', symObjAddr: 0x0, symBinAddr: 0x1D000, symSize: 0x180 }
+  - { offset: 0x1283AB, size: 0x8, addend: 0x0, symName: '-[W3wCircle initWithCoordinates:radius:error:]', symObjAddr: 0x190, symBinAddr: 0x1D180, symSize: 0x160 }
+  - { offset: 0x128550, size: 0x8, addend: 0x0, symName: '-[W3wCircle circle]', symObjAddr: 0x2F0, symBinAddr: 0x1D2E0, symSize: 0x40 }
+  - { offset: 0x12859D, size: 0x8, addend: 0x0, symName: '-[W3wCircle radius]', symObjAddr: 0x330, symBinAddr: 0x1D320, symSize: 0x60 }
+  - { offset: 0x128639, size: 0x8, addend: 0x0, symName: '-[W3wCircle centre]', symObjAddr: 0x390, symBinAddr: 0x1D380, symSize: 0x90 }
+  - { offset: 0x1287F3, size: 0x8, addend: 0x0, symName: '+[W3wCircle is_valid:radius:]', symObjAddr: 0x420, symBinAddr: 0x1D410, symSize: 0x100 }
+  - { offset: 0x128BA4, size: 0x8, addend: 0x0, symName: '-[W3wCircle optional_circle]', symObjAddr: 0x520, symBinAddr: 0x1D510, symSize: 0x30 }
+  - { offset: 0x128BDB, size: 0x8, addend: 0x0, symName: '-[W3wCircle setOptional_circle:]', symObjAddr: 0x550, symBinAddr: 0x1D540, symSize: 0x20 }
+  - { offset: 0x128C9D, size: 0x8, addend: 0x0, symName: '-[W3wCircle .cxx_construct]', symObjAddr: 0x570, symBinAddr: 0x1D560, symSize: 0xD }
+  - { offset: 0x12D873, size: 0x8, addend: 0x0, symName: '-[W3wGridLine initWithStart:end:error:]', symObjAddr: 0x0, symBinAddr: 0x1D570, symSize: 0x170 }
+  - { offset: 0x12D9CD, size: 0x8, addend: 0x0, symName: '-[W3wGridLine start]', symObjAddr: 0x180, symBinAddr: 0x1D6E0, symSize: 0x60 }
+  - { offset: 0x12DA18, size: 0x8, addend: 0x0, symName: '-[W3wGridLine end]', symObjAddr: 0x1E0, symBinAddr: 0x1D740, symSize: 0x60 }
+  - { offset: 0x12DA94, size: 0x8, addend: 0x0, symName: '-[W3wGridLine description]', symObjAddr: 0x240, symBinAddr: 0x1D7A0, symSize: 0xE0 }
+  - { offset: 0x12DC5F, size: 0x8, addend: 0x0, symName: '+[W3wGridLine are_valid:end:]', symObjAddr: 0x320, symBinAddr: 0x1D880, symSize: 0x110 }
+  - { offset: 0x12E01E, size: 0x8, addend: 0x0, symName: '+[W3wGridLine is_valid:end:]', symObjAddr: 0x430, symBinAddr: 0x1D990, symSize: 0x30 }
+  - { offset: 0x12E081, size: 0x8, addend: 0x0, symName: '-[W3wGridLine gridline]', symObjAddr: 0x460, symBinAddr: 0x1D9C0, symSize: 0x30 }
+  - { offset: 0x12E0B8, size: 0x8, addend: 0x0, symName: '-[W3wGridLine setGridline:]', symObjAddr: 0x490, symBinAddr: 0x1D9F0, symSize: 0x20 }
+  - { offset: 0x12E16A, size: 0x8, addend: 0x0, symName: '-[W3wGridLine .cxx_construct]', symObjAddr: 0x4B0, symBinAddr: 0x1DA10, symSize: 0x14 }
+  - { offset: 0x12FFBE, size: 0x8, addend: 0x0, symName: _w3w_call_w3w_ZOPEN64, symObjAddr: 0x0, symBinAddr: 0x1DA30, symSize: 0x20 }
+  - { offset: 0x130048, size: 0x8, addend: 0x0, symName: _w3w_call_w3w_ZOPEN64, symObjAddr: 0x0, symBinAddr: 0x1DA30, symSize: 0x20 }
+  - { offset: 0x13009B, size: 0x8, addend: 0x0, symName: _w3w_call_w3w_ZOPENDISK64, symObjAddr: 0x20, symBinAddr: 0x1DA50, symSize: 0x20 }
+  - { offset: 0x1300FC, size: 0x8, addend: 0x0, symName: _w3w_call_w3w_ZSEEK64, symObjAddr: 0x40, symBinAddr: 0x1DA70, symSize: 0x20 }
+  - { offset: 0x13016D, size: 0x8, addend: 0x0, symName: _w3w_call_w3w_ZTELL64, symObjAddr: 0x60, symBinAddr: 0x1DA90, symSize: 0x40 }
+  - { offset: 0x1301D0, size: 0x8, addend: 0x0, symName: _fill_w3w_zlib_filefunc64_32_def_from_filefunc32, symObjAddr: 0xA0, symBinAddr: 0x1DAD0, symSize: 0x40 }
+  - { offset: 0x130203, size: 0x8, addend: 0x0, symName: _w3w_fill_fopen_filefunc, symObjAddr: 0xE0, symBinAddr: 0x1DB10, symSize: 0x70 }
+  - { offset: 0x13025C, size: 0x8, addend: 0x0, symName: _w3w_fopen_file_func, symObjAddr: 0x150, symBinAddr: 0x1DB80, symSize: 0xB0 }
+  - { offset: 0x130389, size: 0x8, addend: 0x0, symName: _w3w_fopendisk_file_func, symObjAddr: 0x200, symBinAddr: 0x1DC30, symSize: 0xC0 }
+  - { offset: 0x130479, size: 0x8, addend: 0x0, symName: _w3w_fread_file_func, symObjAddr: 0x2C0, symBinAddr: 0x1DCF0, symSize: 0x30 }
+  - { offset: 0x13052E, size: 0x8, addend: 0x0, symName: _w3w_fwrite_file_func, symObjAddr: 0x2F0, symBinAddr: 0x1DD20, symSize: 0x30 }
+  - { offset: 0x1305E7, size: 0x8, addend: 0x0, symName: _w3w_ftell_file_func, symObjAddr: 0x320, symBinAddr: 0x1DD50, symSize: 0x20 }
+  - { offset: 0x130660, size: 0x8, addend: 0x0, symName: _w3w_fseek_file_func, symObjAddr: 0x340, symBinAddr: 0x1DD70, symSize: 0x30 }
+  - { offset: 0x130719, size: 0x8, addend: 0x0, symName: _w3w_fclose_file_func, symObjAddr: 0x370, symBinAddr: 0x1DDA0, symSize: 0x40 }
+  - { offset: 0x1307B9, size: 0x8, addend: 0x0, symName: _w3w_ferror_file_func, symObjAddr: 0x3B0, symBinAddr: 0x1DDE0, symSize: 0x20 }
+  - { offset: 0x130830, size: 0x8, addend: 0x0, symName: _w3w_fill_fopen64_filefunc, symObjAddr: 0x3D0, symBinAddr: 0x1DE00, symSize: 0x70 }
+  - { offset: 0x130857, size: 0x8, addend: 0x0, symName: _w3w_fopen64_file_func, symObjAddr: 0x440, symBinAddr: 0x1DE70, symSize: 0xB0 }
+  - { offset: 0x13093F, size: 0x8, addend: 0x0, symName: _w3w_fopendisk64_file_func, symObjAddr: 0x4F0, symBinAddr: 0x1DF20, symSize: 0xC0 }
+  - { offset: 0x130A21, size: 0x8, addend: 0x0, symName: _w3w_ftell64_file_func, symObjAddr: 0x5B0, symBinAddr: 0x1DFE0, symSize: 0x20 }
+  - { offset: 0x130AA4, size: 0x8, addend: 0x0, symName: _w3w_fseek64_file_func, symObjAddr: 0x5D0, symBinAddr: 0x1E000, symSize: 0x2D }
+  - { offset: 0x130EA6, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleO2eeoiySbAC_ACtFZ', symObjAddr: 0x0, symBinAddr: 0x1E030, symSize: 0x10 }
+  - { offset: 0x130F6D, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOSHAASQWb', symObjAddr: 0x120, symBinAddr: 0x1E0E0, symSize: 0x10 }
+  - { offset: 0x130F81, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOACSQAAWl', symObjAddr: 0x130, symBinAddr: 0x1E0F0, symSize: 0x30 }
+  - { offset: 0x130F95, size: 0x8, addend: 0x0, symName: ___swift_memcpy1_1, symObjAddr: 0x160, symBinAddr: 0x1E120, symSize: 0x10 }
+  - { offset: 0x130FA9, size: 0x8, addend: 0x0, symName: ___swift_noop_void_return, symObjAddr: 0x170, symBinAddr: 0x1E130, symSize: 0x10 }
+  - { offset: 0x130FBD, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOwet', symObjAddr: 0x180, symBinAddr: 0x1E140, symSize: 0x80 }
+  - { offset: 0x130FD1, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOwst', symObjAddr: 0x200, symBinAddr: 0x1E1C0, symSize: 0xD0 }
+  - { offset: 0x130FE5, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOwug', symObjAddr: 0x2D0, symBinAddr: 0x1E290, symSize: 0x10 }
+  - { offset: 0x130FF9, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOwup', symObjAddr: 0x2E0, symBinAddr: 0x1E2A0, symSize: 0x10 }
+  - { offset: 0x13100D, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOwui', symObjAddr: 0x2F0, symBinAddr: 0x1E2B0, symSize: 0x10 }
+  - { offset: 0x131021, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOMa', symObjAddr: 0x300, symBinAddr: 0x1E2C0, symSize: 0x10 }
+  - { offset: 0x131035, size: 0x8, addend: 0x0, symName: ___swift_memcpy16_8, symObjAddr: 0x310, symBinAddr: 0x1E2D0, symSize: 0x10 }
+  - { offset: 0x131049, size: 0x8, addend: 0x0, symName: '_$sSo22CLLocationCoordinate2DVwet', symObjAddr: 0x320, symBinAddr: 0x1E2E0, symSize: 0x20 }
+  - { offset: 0x13105D, size: 0x8, addend: 0x0, symName: '_$sSo22CLLocationCoordinate2DVwst', symObjAddr: 0x340, symBinAddr: 0x1E300, symSize: 0x30 }
+  - { offset: 0x131071, size: 0x8, addend: 0x0, symName: '_$sSo22CLLocationCoordinate2DVMa', symObjAddr: 0x370, symBinAddr: 0x1E330, symSize: 0x30 }
+  - { offset: 0x1310EF, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleOSHAASH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0xE0, symBinAddr: 0x1E0A0, symSize: 0x40 }
+  - { offset: 0x131184, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleO2eeoiySbAC_ACtFZ', symObjAddr: 0x0, symBinAddr: 0x1E030, symSize: 0x10 }
+  - { offset: 0x1311C0, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleO4hash4intoys6HasherVz_tF', symObjAddr: 0x10, symBinAddr: 0x1E040, symSize: 0x20 }
+  - { offset: 0x131236, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkModuleO9hashValueSivg', symObjAddr: 0x30, symBinAddr: 0x1E060, symSize: 0x40 }
+  - { offset: 0x131B2E, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo15W3wEngineOptionC_Tgm5', symObjAddr: 0x2540, symBinAddr: 0x208A0, symSize: 0x60 }
+  - { offset: 0x131B46, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo20W3wAutosuggestOptionC_Tgm5', symObjAddr: 0x25A0, symBinAddr: 0x20900, symSize: 0x60 }
+  - { offset: 0x131B5E, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo14W3wCoordinatesC_Tgm5', symObjAddr: 0x2600, symBinAddr: 0x20960, symSize: 0x60 }
+  - { offset: 0x131B76, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo10W3wCountryC_Tgm5', symObjAddr: 0x2660, symBinAddr: 0x209C0, symSize: 0x60 }
+  - { offset: 0x131BF1, size: 0x8, addend: 0x0, symName: '_$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtF3w3w15W3WEngineOptionO_Tg5', symObjAddr: 0x26C0, symBinAddr: 0x20A20, symSize: 0x110 }
+  - { offset: 0x131D56, size: 0x8, addend: 0x0, symName: '_$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtF3w3w13W3WEngineTypeV_Tg5', symObjAddr: 0x28E0, symBinAddr: 0x20C40, symSize: 0x110 }
+  - { offset: 0x131EBB, size: 0x8, addend: 0x0, symName: '_$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSo22CLLocationCoordinate2DV_Tg5', symObjAddr: 0x29F0, symBinAddr: 0x20D50, symSize: 0x110 }
+  - { offset: 0x132013, size: 0x8, addend: 0x0, symName: '_$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSo14W3wCoordinatesC_Tg5', symObjAddr: 0x2B00, symBinAddr: 0x20E60, symSize: 0x160 }
+  - { offset: 0x1321A5, size: 0x8, addend: 0x0, symName: '_$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtF3w3w12W3WSdkOptionO_Tg5', symObjAddr: 0x2C60, symBinAddr: 0x20FC0, symSize: 0x120 }
+  - { offset: 0x1322DE, size: 0x8, addend: 0x0, symName: '_$ss12_ArrayBufferV13_copyContents8subRange12initializingSpyxGSnySiG_AFtFSo14W3wCoordinatesC_Tg5', symObjAddr: 0x30D0, symBinAddr: 0x21430, symSize: 0x120 }
+  - { offset: 0x1324D6, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOACs0D0AAWl', symObjAddr: 0x36C0, symBinAddr: 0x21A20, symSize: 0x30 }
+  - { offset: 0x1324EA, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledName, symObjAddr: 0x36F0, symBinAddr: 0x21A50, symSize: 0x40 }
+  - { offset: 0x13282D, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsCMa', symObjAddr: 0x4080, symBinAddr: 0x223E0, symSize: 0x20 }
+  - { offset: 0x132841, size: 0x8, addend: 0x0, symName: '_$s3w3w9W3WSdkBoxVSgWOe', symObjAddr: 0x4240, symBinAddr: 0x225A0, symSize: 0x20 }
+  - { offset: 0x132855, size: 0x8, addend: 0x0, symName: '_$s3w3w9W3WSdkBoxVSgWOy', symObjAddr: 0x4260, symBinAddr: 0x225C0, symSize: 0x20 }
+  - { offset: 0x132869, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOWOy', symObjAddr: 0x4280, symBinAddr: 0x225E0, symSize: 0x60 }
+  - { offset: 0x13287D, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOWOy', symObjAddr: 0x42E0, symBinAddr: 0x22640, symSize: 0x20 }
+  - { offset: 0x132891, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOWOe', symObjAddr: 0x4300, symBinAddr: 0x22660, symSize: 0x60 }
+  - { offset: 0x1328A5, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOWOe', symObjAddr: 0x4360, symBinAddr: 0x226C0, symSize: 0x20 }
+  - { offset: 0x1328B9, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOWOe', symObjAddr: 0x43B0, symBinAddr: 0x22710, symSize: 0x13 }
+  - { offset: 0x13305C, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC4path7optionsACSSSg_AA16W3WEngineOptionsCtKcfC', symObjAddr: 0x0, symBinAddr: 0x1E360, symSize: 0x160 }
+  - { offset: 0x1330EE, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC4path7optionsACSSSg_AA16W3WEngineOptionsCtKcfc', symObjAddr: 0x160, symBinAddr: 0x1E4C0, symSize: 0x150 }
+  - { offset: 0x13317C, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC8dataPath10engineTypeACSSSg_AA09W3WEngineG0VtKcfC', symObjAddr: 0x2B0, symBinAddr: 0x1E610, symSize: 0x60 }
+  - { offset: 0x1331B0, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC8dataPath10engineTypeACSSSg_AA09W3WEngineG0VtKcfc', symObjAddr: 0x310, symBinAddr: 0x1E670, symSize: 0x470 }
+  - { offset: 0x1332B2, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC6engineACSo9W3wEngineC_tcfC', symObjAddr: 0x780, symBinAddr: 0x1EAE0, symSize: 0x30 }
+  - { offset: 0x1332ED, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC6engineACSo9W3wEngineC_tcfc', symObjAddr: 0x7B0, symBinAddr: 0x1EB10, symSize: 0x10 }
+  - { offset: 0x13331B, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC20convertToCoordinates5wordsSo22CLLocationCoordinate2DVSgSS_tKF', symObjAddr: 0x7C0, symBinAddr: 0x1EB20, symSize: 0x110 }
+  - { offset: 0x1333C0, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC12convertTo3wa11coordinates8languageSSSgSo22CLLocationCoordinate2DV_AA14W3WSdkLanguageVtKF', symObjAddr: 0x8D0, symBinAddr: 0x1EC30, symSize: 0x2E0 }
+  - { offset: 0x1334DB, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC12convertTo3wa11coordinates8languageSSSgSo22CLLocationCoordinate2DV_SStKF', symObjAddr: 0xBB0, symBinAddr: 0x1EF10, symSize: 0xD0 }
+  - { offset: 0x13355D, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11autosuggest4text7optionsSayAA16W3WSdkSuggestionVGSS_SayAA0gH6OptionOGSgtKF', symObjAddr: 0xC80, symBinAddr: 0x1EFE0, symSize: 0x1F0 }
+  - { offset: 0x13362E, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11autosuggest4text7optionsSayAA16W3WSdkSuggestionVGSS_AA0gH7OptionsCSgtKF', symObjAddr: 0xE70, symBinAddr: 0x1F1D0, symSize: 0x80 }
+  - { offset: 0x133691, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11autosuggest4text7optionsSayAA16W3WSdkSuggestionVGSS_AA0gH6OptionOdtKF', symObjAddr: 0xEF0, symBinAddr: 0x1F250, symSize: 0x10 }
+  - { offset: 0x1336D4, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC7version6moduleSSAA12W3WSdkModuleO_tF', symObjAddr: 0xF00, symBinAddr: 0x1F260, symSize: 0x90 }
+  - { offset: 0x13372D, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11dataVersionSSyF', symObjAddr: 0xF90, symBinAddr: 0x1F2F0, symSize: 0x60 }
+  - { offset: 0x13378D, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11gridSection5south4west5north4eastSayAA10W3WSdkLineVGSgSd_S3dtKF', symObjAddr: 0xFF0, symBinAddr: 0x1F350, symSize: 0x470 }
+  - { offset: 0x133B11, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11gridSection9southWest9northEastSayAA10W3WSdkLineVGSgSo22CLLocationCoordinate2DV_ALtKF', symObjAddr: 0x1460, symBinAddr: 0x1F7C0, symSize: 0x10 }
+  - { offset: 0x133B81, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11gridSection6boundsSayAA10W3WSdkLineVGSgAA0gH3BoxV_tKF', symObjAddr: 0x1470, symBinAddr: 0x1F7D0, symSize: 0x130 }
+  - { offset: 0x133C1C, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC18availableLanguagesSayAA14W3WSdkLanguageVGyF', symObjAddr: 0x15A0, symBinAddr: 0x1F900, symSize: 0xA0 }
+  - { offset: 0x133C69, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC18availableLanguages12voiceSupportSayAA14W3WSdkLanguageVGSb_tF', symObjAddr: 0x1640, symBinAddr: 0x1F9A0, symSize: 0xA0 }
+  - { offset: 0x133CC6, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC15convertToSquare5wordsAA06W3WSdkF0VSgSS_tKF', symObjAddr: 0x16E0, symBinAddr: 0x1FA40, symSize: 0xF0 }
+  - { offset: 0x133D2F, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC15convertToSquare11coordinates8languageAA06W3WSdkF0VSgSo22CLLocationCoordinate2DV_AA0iJ8LanguageVtKF', symObjAddr: 0x17D0, symBinAddr: 0x1FB30, symSize: 0x190 }
+  - { offset: 0x133DBD, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC15convertToSquare11coordinates8languageAA06W3WSdkF0VSgSo22CLLocationCoordinate2DV_SStKF', symObjAddr: 0x1960, symBinAddr: 0x1FCC0, symSize: 0xD0 }
+  - { offset: 0x133E35, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11extract3was4textSaySSGSS_tF', symObjAddr: 0x1A30, symBinAddr: 0x1FD90, symSize: 0x70 }
+  - { offset: 0x133EA7, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC10makeSquare33_CB4FAD459F9BA0015496291DB4F53F8CLL5words11coordinatesAA06W3WSdkE0VSS_So22CLLocationCoordinate2DVtKF', symObjAddr: 0x1AA0, symBinAddr: 0x1FE00, symSize: 0x5C0 }
+  - { offset: 0x134001, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC20makeSwiftBoundingBox33_CB4FAD459F9BA0015496291DB4F53F8CLL4fromAA06W3WSdkG0VSgSo03W3wfG0CSg_tF', symObjAddr: 0x2060, symBinAddr: 0x203C0, symSize: 0x2C0 }
+  - { offset: 0x134181, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsCfd', symObjAddr: 0x2320, symBinAddr: 0x20680, symSize: 0x20 }
+  - { offset: 0x1341B2, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsCfD', symObjAddr: 0x2340, symBinAddr: 0x206A0, symSize: 0x30 }
+  - { offset: 0x1341F3, size: 0x8, addend: 0x0, symName: '_$sSo9W3wEngineC8dataPath7optionsABSSSg_SaySo0aB6OptionCGSgtKcfcTO', symObjAddr: 0x2370, symBinAddr: 0x206D0, symSize: 0x120 }
+  - { offset: 0x134207, size: 0x8, addend: 0x0, symName: '_$sSo11W3wLanguageC6localeABSS_tKcfcTO', symObjAddr: 0x2490, symBinAddr: 0x207F0, symSize: 0xB0 }
+  - { offset: 0x13428C, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11swiftToObjC33_CB4FAD459F9BA0015496291DB4F53F8CLL7optionsSaySo15W3wEngineOptionCGSayAA09W3WEngineQ0OGSg_tKFZTf4nd_n', symObjAddr: 0x3460, symBinAddr: 0x217C0, symSize: 0x260 }
+  - { offset: 0x134572, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11swiftToObjC33_CB4FAD459F9BA0015496291DB4F53F8CLL7optionsSaySo20W3wAutosuggestOptionCGSayAA06W3WSdkQ0OGSg_tKFTf4nd_n', symObjAddr: 0x3730, symBinAddr: 0x21A90, symSize: 0x280 }
+  - { offset: 0x1347FB, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11objCToSwift33_CB4FAD459F9BA0015496291DB4F53F8CLL11suggestionsSayAA16W3WSdkSuggestionVGSaySo03W3wQ0CGSg_tKFTf4nd_n', symObjAddr: 0x39B0, symBinAddr: 0x21D10, symSize: 0x280 }
+  - { offset: 0x134B69, size: 0x8, addend: 0x0, symName: '_$s3w3w10What3WordsC11objCToSwift33_CB4FAD459F9BA0015496291DB4F53F8CLL9languagesSayAA14W3WSdkLanguageVGSaySo03W3wQ0CGSg_tKFTf4nd_n', symObjAddr: 0x3C30, symBinAddr: 0x21F90, symSize: 0x450 }
+  - { offset: 0x135000, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV6deviceACvpZ', symObjAddr: 0x5A0, symBinAddr: 0x118AA8, symSize: 0x0 }
+  - { offset: 0x1350D4, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV6serverACvpZ', symObjAddr: 0x5A8, symBinAddr: 0x118AB0, symSize: 0x0 }
+  - { offset: 0x135216, size: 0x8, addend: 0x0, symName: '_$sSo13W3wEngineTypeCMa', symObjAddr: 0x560, symBinAddr: 0x22C80, symSize: 0x30 }
+  - { offset: 0x13522A, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeVMa', symObjAddr: 0x590, symBinAddr: 0x22CB0, symSize: 0xA }
+  - { offset: 0x1352EE, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV2eeoiySbAC_ACtFZ', symObjAddr: 0x20, symBinAddr: 0x22750, symSize: 0x10 }
+  - { offset: 0x13535F, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV06engineD0ACSo09W3wEngineD0C_tcfC', symObjAddr: 0x50, symBinAddr: 0x22780, symSize: 0x50 }
+  - { offset: 0x1353BA, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV12getAvailableSayACGyFZ', symObjAddr: 0x180, symBinAddr: 0x228B0, symSize: 0x1D0 }
+  - { offset: 0x13567A, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV06engineD0ACSS_tKcfC', symObjAddr: 0x350, symBinAddr: 0x22A80, symSize: 0x90 }
+  - { offset: 0x1356C9, size: 0x8, addend: 0x0, symName: '_$sSo13W3wEngineTypeC4typeABSS_tKcfcTO', symObjAddr: 0x3F0, symBinAddr: 0x22B10, symSize: 0xB0 }
+  - { offset: 0x1356DD, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WEngineTypeV2eeoiySbAC_ACtFZTf4nnd_n', symObjAddr: 0x4A0, symBinAddr: 0x22BC0, symSize: 0xC0 }
+  - { offset: 0x1357B8, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorO2eeoiySbAC_ACtFZ', symObjAddr: 0x0, symBinAddr: 0x22CC0, symSize: 0x10 }
+  - { offset: 0x135869, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwCP', symObjAddr: 0x180, symBinAddr: 0x22DF0, symSize: 0x30 }
+  - { offset: 0x13587D, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwxx', symObjAddr: 0x1B0, symBinAddr: 0x22E20, symSize: 0x10 }
+  - { offset: 0x135891, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwca', symObjAddr: 0x1C0, symBinAddr: 0x22E30, symSize: 0x40 }
+  - { offset: 0x1358A5, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwta', symObjAddr: 0x210, symBinAddr: 0x22E70, symSize: 0x30 }
+  - { offset: 0x1358B9, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwet', symObjAddr: 0x240, symBinAddr: 0x22EA0, symSize: 0x40 }
+  - { offset: 0x1358CD, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwst', symObjAddr: 0x280, symBinAddr: 0x22EE0, symSize: 0x40 }
+  - { offset: 0x1358E1, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwug', symObjAddr: 0x2C0, symBinAddr: 0x22F20, symSize: 0x20 }
+  - { offset: 0x1358F5, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOwui', symObjAddr: 0x2F0, symBinAddr: 0x22F40, symSize: 0x30 }
+  - { offset: 0x135909, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOMa', symObjAddr: 0x320, symBinAddr: 0x22F70, symSize: 0x10 }
+  - { offset: 0x135928, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOs0D0AAsADP7_domainSSvgTW', symObjAddr: 0x50, symBinAddr: 0x22D10, symSize: 0x10 }
+  - { offset: 0x135944, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOs0D0AAsADP5_codeSivgTW', symObjAddr: 0x60, symBinAddr: 0x22D20, symSize: 0x10 }
+  - { offset: 0x135960, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOs0D0AAsADP9_userInfoyXlSgvgTW', symObjAddr: 0x70, symBinAddr: 0x22D30, symSize: 0x10 }
+  - { offset: 0x13597C, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorOs0D0AAsADP19_getEmbeddedNSErroryXlSgyFTW', symObjAddr: 0x80, symBinAddr: 0x22D40, symSize: 0x10 }
+  - { offset: 0x1359B4, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorO2eeoiySbAC_ACtFZ', symObjAddr: 0x0, symBinAddr: 0x22CC0, symSize: 0x10 }
+  - { offset: 0x1359C8, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorO11descriptionSSvg', symObjAddr: 0x10, symBinAddr: 0x22CD0, symSize: 0x40 }
+  - { offset: 0x135A4E, size: 0x8, addend: 0x0, symName: '_$s3w3w11W3WSdkErrorO2eeoiySbAC_ACtFZTf4nnd_n', symObjAddr: 0xE0, symBinAddr: 0x22D50, symSize: 0xA0 }
+  - { offset: 0x135B84, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleV6centerSo22CLLocationCoordinate2DVvg', symObjAddr: 0x0, symBinAddr: 0x22F90, symSize: 0x70 }
+  - { offset: 0x135C81, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVwCP', symObjAddr: 0x300, symBinAddr: 0x23290, symSize: 0x20 }
+  - { offset: 0x135C95, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVwxx', symObjAddr: 0x320, symBinAddr: 0x232B0, symSize: 0x10 }
+  - { offset: 0x135CA9, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVwca', symObjAddr: 0x330, symBinAddr: 0x232C0, symSize: 0x30 }
+  - { offset: 0x135CBD, size: 0x8, addend: 0x0, symName: ___swift_memcpy8_8, symObjAddr: 0x360, symBinAddr: 0x232F0, symSize: 0x10 }
+  - { offset: 0x135CD1, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVwta', symObjAddr: 0x370, symBinAddr: 0x23300, symSize: 0x30 }
+  - { offset: 0x135CE5, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVwet', symObjAddr: 0x3A0, symBinAddr: 0x23330, symSize: 0x50 }
+  - { offset: 0x135CF9, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVwst', symObjAddr: 0x3F0, symBinAddr: 0x23380, symSize: 0x40 }
+  - { offset: 0x135D0D, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleVMa', symObjAddr: 0x430, symBinAddr: 0x233C0, symSize: 0x10 }
+  - { offset: 0x135D40, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleV6centerSo22CLLocationCoordinate2DVvg', symObjAddr: 0x0, symBinAddr: 0x22F90, symSize: 0x70 }
+  - { offset: 0x135EA5, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleV6radiusAA0bC8DistanceVvg', symObjAddr: 0x70, symBinAddr: 0x23000, symSize: 0x80 }
+  - { offset: 0x135F70, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleV6center6radiusACSo22CLLocationCoordinate2DV_AA0bC8DistanceVtKcfC', symObjAddr: 0xF0, symBinAddr: 0x23080, symSize: 0x120 }
+  - { offset: 0x136028, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkCircleV6center12radiusMetersACSo22CLLocationCoordinate2DV_SdtKcfC', symObjAddr: 0x210, symBinAddr: 0x231A0, symSize: 0xF0 }
+  - { offset: 0x136150, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkPolygonV6pointsSaySo22CLLocationCoordinate2DVGvg', symObjAddr: 0x0, symBinAddr: 0x233E0, symSize: 0x1E0 }
+  - { offset: 0x1362D0, size: 0x8, addend: 0x0, symName: '_$sSo14W3wCoordinatesCMa', symObjAddr: 0x1E0, symBinAddr: 0x235C0, symSize: 0x30 }
+  - { offset: 0x13637E, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkPolygonVMa', symObjAddr: 0x650, symBinAddr: 0x23900, symSize: 0x10 }
+  - { offset: 0x1364D8, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkPolygonV6pointsSaySo22CLLocationCoordinate2DVGvg', symObjAddr: 0x0, symBinAddr: 0x233E0, symSize: 0x1E0 }
+  - { offset: 0x1367A7, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkPolygonV6pointsACSaySo22CLLocationCoordinate2DVG_tKcfC', symObjAddr: 0x210, symBinAddr: 0x235F0, symSize: 0x250 }
+  - { offset: 0x136A3D, size: 0x8, addend: 0x0, symName: '_$sSo10W3wPolygonC6pointsABSgSaySo0A11CoordinatesCG_tKcfcTO', symObjAddr: 0x460, symBinAddr: 0x23840, symSize: 0xC0 }
+  - { offset: 0x136B48, size: 0x8, addend: 0x0, symName: '_$s3w3w10W3WSdkLineVMa', symObjAddr: 0x390, symBinAddr: 0x23B70, symSize: 0x10 }
+  - { offset: 0x136BEE, size: 0x8, addend: 0x0, symName: '_$s3w3w10W3WSdkLineV4objcACSo07W3wGridD0C_tcfC', symObjAddr: 0x0, symBinAddr: 0x23910, symSize: 0x10 }
+  - { offset: 0x136C66, size: 0x8, addend: 0x0, symName: '_$s3w3w10W3WSdkLineV5start3endACSo22CLLocationCoordinate2DV_AGtKcfC', symObjAddr: 0xC0, symBinAddr: 0x239D0, symSize: 0x1A0 }
+  - { offset: 0x136EB8, size: 0x8, addend: 0x0, symName: '_$sSo13W3wSuggestionCMa', symObjAddr: 0x270, symBinAddr: 0x23DF0, symSize: 0x30 }
+  - { offset: 0x136ECC, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionVSHAASQWb', symObjAddr: 0x450, symBinAddr: 0x23F00, symSize: 0x10 }
+  - { offset: 0x136EE0, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionVACSQAAWl', symObjAddr: 0x460, symBinAddr: 0x23F10, symSize: 0x30 }
+  - { offset: 0x136EF4, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionVMa', symObjAddr: 0x650, symBinAddr: 0x23F40, symSize: 0x10 }
+  - { offset: 0x136F78, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionVSHAASH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0x3E0, symBinAddr: 0x23E90, symSize: 0x70 }
+  - { offset: 0x136FFB, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionV5wordsSSSgvg', symObjAddr: 0x0, symBinAddr: 0x23B80, symSize: 0x60 }
+  - { offset: 0x137024, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionV12nearestPlaceSSSgvg', symObjAddr: 0x80, symBinAddr: 0x23C00, symSize: 0x60 }
+  - { offset: 0x13704D, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionV15distanceToFocusAA0bC8DistanceVSgvg', symObjAddr: 0xE0, symBinAddr: 0x23C60, symSize: 0x40 }
+  - { offset: 0x137083, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionV4hash4intoys6HasherVz_tF', symObjAddr: 0x180, symBinAddr: 0x23D00, symSize: 0x60 }
+  - { offset: 0x1370E9, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionV2eeoiySbAC_ACtFZ', symObjAddr: 0x1E0, symBinAddr: 0x23D60, symSize: 0x90 }
+  - { offset: 0x137121, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WSdkSuggestionV9hashValueSivg', symObjAddr: 0x2A0, symBinAddr: 0x23E20, symSize: 0x70 }
+  - { offset: 0x1372CC, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOwxx', symObjAddr: 0x170, symBinAddr: 0x240A0, symSize: 0x20 }
+  - { offset: 0x1372E0, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOwca', symObjAddr: 0x1E0, symBinAddr: 0x24100, symSize: 0x80 }
+  - { offset: 0x1372F4, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOwta', symObjAddr: 0x270, symBinAddr: 0x24180, symSize: 0x50 }
+  - { offset: 0x137308, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOwet', symObjAddr: 0x2C0, symBinAddr: 0x241D0, symSize: 0x50 }
+  - { offset: 0x13731C, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOwst', symObjAddr: 0x310, symBinAddr: 0x24220, symSize: 0x50 }
+  - { offset: 0x137330, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeOMa', symObjAddr: 0x3C0, symBinAddr: 0x24270, symSize: 0xA }
+  - { offset: 0x137345, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkInputTypeO8rawValueSSvg', symObjAddr: 0x0, symBinAddr: 0x23F50, symSize: 0x140 }
+  - { offset: 0x137644, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceVSHAASQWb', symObjAddr: 0x950, symBinAddr: 0x24940, symSize: 0x10 }
+  - { offset: 0x137658, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceVACSQAAWl', symObjAddr: 0x960, symBinAddr: 0x24950, symSize: 0x30 }
+  - { offset: 0x13766C, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceVMa', symObjAddr: 0xBE0, symBinAddr: 0x24AA0, symSize: 0x10 }
+  - { offset: 0x1376BF, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV6metersACSd_tcfC', symObjAddr: 0x0, symBinAddr: 0x24280, symSize: 0x40 }
+  - { offset: 0x13774D, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV6metersSdvg', symObjAddr: 0x40, symBinAddr: 0x242C0, symSize: 0x20 }
+  - { offset: 0x137776, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV6metersSdvs', symObjAddr: 0x70, symBinAddr: 0x242E0, symSize: 0x50 }
+  - { offset: 0x1377CF, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV6metersSdvM', symObjAddr: 0xC0, symBinAddr: 0x24330, symSize: 0x40 }
+  - { offset: 0x137814, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV6metersSdvM.resume.0', symObjAddr: 0x100, symBinAddr: 0x24370, symSize: 0x50 }
+  - { offset: 0x13786C, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV12floatLiteralACSf_tcfC', symObjAddr: 0x3E0, symBinAddr: 0x24610, symSize: 0x50 }
+  - { offset: 0x137908, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV4zeroSdvgZ', symObjAddr: 0x650, symBinAddr: 0x24880, symSize: 0x10 }
+  - { offset: 0x13792A, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV13circumferenceSdvgZ', symObjAddr: 0x660, symBinAddr: 0x24890, symSize: 0x10 }
+  - { offset: 0x13794C, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceV2eeoiySbAC_ACtFZ', symObjAddr: 0x6D0, symBinAddr: 0x248A0, symSize: 0xA0 }
+  - { offset: 0x137988, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceVSQAASQ2eeoiySbx_xtFZTW', symObjAddr: 0x990, symBinAddr: 0x24980, symSize: 0xA0 }
+  - { offset: 0x137A3B, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsCACycfC', symObjAddr: 0x0, symBinAddr: 0x24AB0, symSize: 0x30 }
+  - { offset: 0x137B84, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC7optionsSayAA0bC6OptionOGvpACTk', symObjAddr: 0x30, symBinAddr: 0x24AE0, symSize: 0x50 }
+  - { offset: 0x137C3B, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsCMa', symObjAddr: 0x510, symBinAddr: 0x24FC0, symSize: 0x20 }
+  - { offset: 0x137C75, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsCACycfC', symObjAddr: 0x0, symBinAddr: 0x24AB0, symSize: 0x30 }
+  - { offset: 0x137D0D, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC7optionsSayAA0bC6OptionOGvg', symObjAddr: 0x80, symBinAddr: 0x24B30, symSize: 0x30 }
+  - { offset: 0x137D2A, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC7optionsSayAA0bC6OptionOGvs', symObjAddr: 0xB0, symBinAddr: 0x24B60, symSize: 0x40 }
+  - { offset: 0x137D51, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC7optionsSayAA0bC6OptionOGvM', symObjAddr: 0xF0, symBinAddr: 0x24BA0, symSize: 0x30 }
+  - { offset: 0x137D6E, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC7optionsSayAA0bC6OptionOGvM.resume.0', symObjAddr: 0x120, symBinAddr: 0x24BD0, symSize: 0x10 }
+  - { offset: 0x137D8F, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsCACycfc', symObjAddr: 0x130, symBinAddr: 0x24BE0, symSize: 0x20 }
+  - { offset: 0x137DC2, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC10engineTypeyAcA0bcF0VF', symObjAddr: 0x150, symBinAddr: 0x24C00, symSize: 0xE0 }
+  - { offset: 0x137EDE, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC9cacheSize9megabytesACSi_tF', symObjAddr: 0x230, symBinAddr: 0x24CE0, symSize: 0xD0 }
+  - { offset: 0x13802E, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC10engineTypeyAcA0bcF0VFZ', symObjAddr: 0x300, symBinAddr: 0x24DB0, symSize: 0xF0 }
+  - { offset: 0x1381E3, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsC9cacheSize9megabytesACSi_tFZ', symObjAddr: 0x3F0, symBinAddr: 0x24EA0, symSize: 0xE0 }
+  - { offset: 0x13837E, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsCfd', symObjAddr: 0x4D0, symBinAddr: 0x24F80, symSize: 0x20 }
+  - { offset: 0x1383AF, size: 0x8, addend: 0x0, symName: '_$s3w3w16W3WEngineOptionsCfD', symObjAddr: 0x4F0, symBinAddr: 0x24FA0, symSize: 0x20 }
+  - { offset: 0x1384A0, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwCP', symObjAddr: 0x0, symBinAddr: 0x250C0, symSize: 0x40 }
+  - { offset: 0x1384B8, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwCP', symObjAddr: 0x0, symBinAddr: 0x250C0, symSize: 0x40 }
+  - { offset: 0x1384CC, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOWOy', symObjAddr: 0x40, symBinAddr: 0x25100, symSize: 0x20 }
+  - { offset: 0x1384E0, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwxx', symObjAddr: 0x60, symBinAddr: 0x25120, symSize: 0x20 }
+  - { offset: 0x1384F4, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwca', symObjAddr: 0xA0, symBinAddr: 0x25140, symSize: 0x40 }
+  - { offset: 0x138508, size: 0x8, addend: 0x0, symName: ___swift_memcpy9_8, symObjAddr: 0xE0, symBinAddr: 0x25180, symSize: 0x20 }
+  - { offset: 0x13851C, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwta', symObjAddr: 0x100, symBinAddr: 0x251A0, symSize: 0x30 }
+  - { offset: 0x138530, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwet', symObjAddr: 0x130, symBinAddr: 0x251D0, symSize: 0x50 }
+  - { offset: 0x138544, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwst', symObjAddr: 0x180, symBinAddr: 0x25220, symSize: 0x40 }
+  - { offset: 0x138558, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwug', symObjAddr: 0x1C0, symBinAddr: 0x25260, symSize: 0x10 }
+  - { offset: 0x13856C, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOwui', symObjAddr: 0x1E0, symBinAddr: 0x25270, symSize: 0x10 }
+  - { offset: 0x138580, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WEngineOptionOMa', symObjAddr: 0x1F0, symBinAddr: 0x25280, symSize: 0x10 }
+  - { offset: 0x13862C, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV5words7country12nearestPlace15distanceToFocus8language11coordinates6boundsACSSSg_AA0bC7CountryVSgAkA0bC8DistanceVSgAA0bC8LanguageVSgSo22CLLocationCoordinate2DVSgAA0bC3BoxVSgtcfC', symObjAddr: 0x0, symBinAddr: 0x252A0, symSize: 0x50 }
+  - { offset: 0x138953, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwCP', symObjAddr: 0x690, symBinAddr: 0x25880, symSize: 0x30 }
+  - { offset: 0x138967, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwxx', symObjAddr: 0x6C0, symBinAddr: 0x258B0, symSize: 0x70 }
+  - { offset: 0x13897B, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwcp', symObjAddr: 0x730, symBinAddr: 0x25920, symSize: 0xC0 }
+  - { offset: 0x13898F, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwca', symObjAddr: 0x7F0, symBinAddr: 0x259E0, symSize: 0x1D0 }
+  - { offset: 0x1389A3, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkCountryVWOh', symObjAddr: 0x9C0, symBinAddr: 0x25BB0, symSize: 0x30 }
+  - { offset: 0x1389B7, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkDistanceVWOh', symObjAddr: 0x9F0, symBinAddr: 0x25BE0, symSize: 0x30 }
+  - { offset: 0x1389CB, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageVWOh', symObjAddr: 0xA20, symBinAddr: 0x25C10, symSize: 0x30 }
+  - { offset: 0x1389DF, size: 0x8, addend: 0x0, symName: '_$s3w3w9W3WSdkBoxVWOh', symObjAddr: 0xA50, symBinAddr: 0x25C40, symSize: 0x30 }
+  - { offset: 0x1389F3, size: 0x8, addend: 0x0, symName: ___swift_memcpy88_8, symObjAddr: 0xA80, symBinAddr: 0x25C70, symSize: 0x40 }
+  - { offset: 0x138A07, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwta', symObjAddr: 0xAC0, symBinAddr: 0x25CB0, symSize: 0x160 }
+  - { offset: 0x138A1B, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwet', symObjAddr: 0xC20, symBinAddr: 0x25E10, symSize: 0x50 }
+  - { offset: 0x138A2F, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVwst', symObjAddr: 0xC70, symBinAddr: 0x25E60, symSize: 0x60 }
+  - { offset: 0x138A43, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareVMa', symObjAddr: 0xCD0, symBinAddr: 0x25EC0, symSize: 0xA }
+  - { offset: 0x138B29, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV5words7country12nearestPlace15distanceToFocus8language11coordinates6boundsACSSSg_AA0bC7CountryVSgAkA0bC8DistanceVSgAA0bC8LanguageVSgSo22CLLocationCoordinate2DVSgAA0bC3BoxVSgtcfC', symObjAddr: 0x0, symBinAddr: 0x252A0, symSize: 0x50 }
+  - { offset: 0x138CF8, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV5words7country12nearestPlace15distanceToFocus8language11coordinates15southWestBounds09northEastP0ACSSSg_AA0bC7CountryVSgAlA0bC8DistanceVSgAA0bC8LanguageVSgSo22CLLocationCoordinate2DVSgA2XtcfC', symObjAddr: 0x50, symBinAddr: 0x252F0, symSize: 0x2C0 }
+  - { offset: 0x138E45, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV5wordsSSSgvg', symObjAddr: 0x310, symBinAddr: 0x255B0, symSize: 0x30 }
+  - { offset: 0x138E5F, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV5wordsSSSgvs', symObjAddr: 0x340, symBinAddr: 0x255E0, symSize: 0x30 }
+  - { offset: 0x138E93, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV5wordsSSSgvM', symObjAddr: 0x370, symBinAddr: 0x25610, symSize: 0x10 }
+  - { offset: 0x138EA7, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV7countryAA0bC7CountryVSgvg', symObjAddr: 0x390, symBinAddr: 0x25620, symSize: 0x20 }
+  - { offset: 0x138EBB, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV7countryAA0bC7CountryVSgvs', symObjAddr: 0x3D0, symBinAddr: 0x25640, symSize: 0x20 }
+  - { offset: 0x138EEF, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV7countryAA0bC7CountryVSgvM', symObjAddr: 0x410, symBinAddr: 0x25660, symSize: 0x20 }
+  - { offset: 0x138F13, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV12nearestPlaceSSSgvg', symObjAddr: 0x440, symBinAddr: 0x25680, symSize: 0x30 }
+  - { offset: 0x138F27, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV12nearestPlaceSSSgvs', symObjAddr: 0x470, symBinAddr: 0x256B0, symSize: 0x30 }
+  - { offset: 0x138F5B, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV12nearestPlaceSSSgvM', symObjAddr: 0x4A0, symBinAddr: 0x256E0, symSize: 0x20 }
+  - { offset: 0x138F7F, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV15distanceToFocusAA0bC8DistanceVSgvg', symObjAddr: 0x4D0, symBinAddr: 0x25700, symSize: 0x20 }
+  - { offset: 0x138F93, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV15distanceToFocusAA0bC8DistanceVSgvs', symObjAddr: 0x4F0, symBinAddr: 0x25720, symSize: 0x20 }
+  - { offset: 0x138FC7, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV15distanceToFocusAA0bC8DistanceVSgvM', symObjAddr: 0x510, symBinAddr: 0x25740, symSize: 0x20 }
+  - { offset: 0x138FEB, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV8languageAA0bC8LanguageVSgvg', symObjAddr: 0x540, symBinAddr: 0x25760, symSize: 0x20 }
+  - { offset: 0x138FFF, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV8languageAA0bC8LanguageVSgvs', symObjAddr: 0x560, symBinAddr: 0x25780, symSize: 0x20 }
+  - { offset: 0x139033, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV8languageAA0bC8LanguageVSgvM', symObjAddr: 0x580, symBinAddr: 0x257A0, symSize: 0x20 }
+  - { offset: 0x139057, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV11coordinatesSo22CLLocationCoordinate2DVSgvg', symObjAddr: 0x5B0, symBinAddr: 0x257C0, symSize: 0x20 }
+  - { offset: 0x13906B, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV11coordinatesSo22CLLocationCoordinate2DVSgvs', symObjAddr: 0x5D0, symBinAddr: 0x257E0, symSize: 0x20 }
+  - { offset: 0x13909F, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV11coordinatesSo22CLLocationCoordinate2DVSgvM', symObjAddr: 0x5F0, symBinAddr: 0x25800, symSize: 0x20 }
+  - { offset: 0x1390C3, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV6boundsAA0bC3BoxVSgvg', symObjAddr: 0x620, symBinAddr: 0x25820, symSize: 0x20 }
+  - { offset: 0x1390D7, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV6boundsAA0bC3BoxVSgvs', symObjAddr: 0x640, symBinAddr: 0x25840, symSize: 0x20 }
+  - { offset: 0x13910B, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkSquareV6boundsAA0bC3BoxVSgvM', symObjAddr: 0x660, symBinAddr: 0x25860, symSize: 0x20 }
+  - { offset: 0x1393F3, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsCMa', symObjAddr: 0xA40, symBinAddr: 0x26760, symSize: 0x20 }
+  - { offset: 0x13944D, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsC9inputTypeyAcA0bc5InputF0OF', symObjAddr: 0x160, symBinAddr: 0x25EE0, symSize: 0xF0 }
+  - { offset: 0x139575, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsC8languageyAcA0bC8LanguageVF', symObjAddr: 0x250, symBinAddr: 0x25FD0, symSize: 0xE0 }
+  - { offset: 0x13969D, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsC10preferLandyACSbF', symObjAddr: 0x330, symBinAddr: 0x260B0, symSize: 0xD0 }
+  - { offset: 0x1397EB, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsC5focusyACSo22CLLocationCoordinate2DVF', symObjAddr: 0x400, symBinAddr: 0x26180, symSize: 0xE0 }
+  - { offset: 0x139980, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsC8languageyACSSKF', symObjAddr: 0x710, symBinAddr: 0x26490, symSize: 0x150 }
+  - { offset: 0x139B15, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkOptionsC4clip11countryCodeACSS_tKF', symObjAddr: 0x860, symBinAddr: 0x265E0, symSize: 0x130 }
+  - { offset: 0x139D10, size: 0x8, addend: 0x0, symName: '_$s3w3w18W3WSwiftSdkVersionCfD', symObjAddr: 0x0, symBinAddr: 0x268E0, symSize: 0x20 }
+  - { offset: 0x139D4B, size: 0x8, addend: 0x0, symName: '_$s3w3w18W3WSwiftSdkVersionCMa', symObjAddr: 0x20, symBinAddr: 0x26900, symSize: 0x14 }
+  - { offset: 0x139D66, size: 0x8, addend: 0x0, symName: '_$s3w3w18W3WSwiftSdkVersionCfD', symObjAddr: 0x0, symBinAddr: 0x268E0, symSize: 0x20 }
+  - { offset: 0x139E25, size: 0x8, addend: 0x0, symName: '_$s3w3w9W3WSdkBoxV9southWest9northEastACSo22CLLocationCoordinate2DV_AGtKcfC', symObjAddr: 0xE0, symBinAddr: 0x26A00, symSize: 0x1A0 }
+  - { offset: 0x139F5B, size: 0x8, addend: 0x0, symName: '_$s3w3w9W3WSdkBoxVMa', symObjAddr: 0x3C0, symBinAddr: 0x26BA0, symSize: 0x10 }
+  - { offset: 0x139F70, size: 0x8, addend: 0x0, symName: '_$s3w3w9W3WSdkBoxV9southWest9northEastACSo22CLLocationCoordinate2DV_AGtKcfC', symObjAddr: 0xE0, symBinAddr: 0x26A00, symSize: 0x1A0 }
+  - { offset: 0x13A465, size: 0x8, addend: 0x0, symName: '_$ss15ContiguousArrayV16_createNewBuffer14bufferIsUnique15minimumCapacity13growForAppendySb_SiSbtF3w3w13W3WSdkCountryV_Tg5', symObjAddr: 0xB00, symBinAddr: 0x27430, symSize: 0x20 }
+  - { offset: 0x13A47D, size: 0x8, addend: 0x0, symName: '_$ss15ContiguousArrayV16_createNewBuffer14bufferIsUnique15minimumCapacity13growForAppendySb_SiSbtFSS_Tg5', symObjAddr: 0xB20, symBinAddr: 0x27450, symSize: 0x20 }
+  - { offset: 0x13A4ED, size: 0x8, addend: 0x0, symName: '_$ss22_ContiguousArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtF3w3w13W3WSdkCountryV_Tg5', symObjAddr: 0xB40, symBinAddr: 0x27470, symSize: 0x110 }
+  - { offset: 0x13A631, size: 0x8, addend: 0x0, symName: '_$ss22_ContiguousArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSS_Tg5', symObjAddr: 0xC50, symBinAddr: 0x27580, symSize: 0x110 }
+  - { offset: 0x13A71D, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkCountryVSHAASQWb', symObjAddr: 0xD90, symBinAddr: 0x27690, symSize: 0x10 }
+  - { offset: 0x13A731, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkCountryVACSQAAWl', symObjAddr: 0xDA0, symBinAddr: 0x276A0, symSize: 0x30 }
+  - { offset: 0x13A745, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkCountriesVSHAASQWb', symObjAddr: 0xDD0, symBinAddr: 0x276D0, symSize: 0x10 }
+  - { offset: 0x13A759, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkCountriesVACSQAAWl', symObjAddr: 0xDE0, symBinAddr: 0x276E0, symSize: 0x30 }
+  - { offset: 0x13A76D, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkCountryVMa', symObjAddr: 0xED0, symBinAddr: 0x27730, symSize: 0x10 }
+  - { offset: 0x13A781, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkCountriesVMa', symObjAddr: 0xF90, symBinAddr: 0x27740, symSize: 0x10 }
+  - { offset: 0x13A7A2, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkCountryV4codeACSS_tKcfC', symObjAddr: 0x0, symBinAddr: 0x26BB0, symSize: 0x50 }
+  - { offset: 0x13A7F3, size: 0x8, addend: 0x0, symName: '_$s3w3w13W3WSdkCountryV4codeSSvg', symObjAddr: 0x50, symBinAddr: 0x26C00, symSize: 0x60 }
+  - { offset: 0x13A849, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkCountriesV9countriesACSayAA0bC7CountryVG_tKcfC', symObjAddr: 0x140, symBinAddr: 0x26CD0, symSize: 0x2E0 }
+  - { offset: 0x13AB08, size: 0x8, addend: 0x0, symName: '_$s3w3w15W3WSdkCountriesV7asArraySayAA0bC7CountryVGyF', symObjAddr: 0x420, symBinAddr: 0x26FB0, symSize: 0x1B0 }
+  - { offset: 0x13ACF9, size: 0x8, addend: 0x0, symName: '_$sSo10W3wCountryC4codeABSS_tKcfcTO', symObjAddr: 0x990, symBinAddr: 0x272C0, symSize: 0xB0 }
+  - { offset: 0x13AD0D, size: 0x8, addend: 0x0, symName: '_$sSo12W3wCountriesC9countriesABSgSaySo0A7CountryCG_tKcfcTO', symObjAddr: 0xA40, symBinAddr: 0x27370, symSize: 0xC0 }
+  - { offset: 0x13AE37, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageV7englishACvpZ', symObjAddr: 0x8B0, symBinAddr: 0x118D88, symSize: 0x0 }
+  - { offset: 0x13AF54, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageV7english_WZ', symObjAddr: 0xA0, symBinAddr: 0x27830, symSize: 0x90 }
+  - { offset: 0x13AFBF, size: 0x8, addend: 0x0, symName: '_$sSo11W3wLanguageCMa', symObjAddr: 0x6C0, symBinAddr: 0x27BB0, symSize: 0x30 }
+  - { offset: 0x13AFD3, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageVSHAASQWb', symObjAddr: 0x6F0, symBinAddr: 0x27BE0, symSize: 0x10 }
+  - { offset: 0x13AFE7, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageVACSQAAWl', symObjAddr: 0x700, symBinAddr: 0x27BF0, symSize: 0x30 }
+  - { offset: 0x13AFFB, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageVMa', symObjAddr: 0x860, symBinAddr: 0x27C20, symSize: 0x10 }
+  - { offset: 0x13B067, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageVyACSSKcfC', symObjAddr: 0x20, symBinAddr: 0x277B0, symSize: 0x80 }
+  - { offset: 0x13B0D7, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageV7englishACvgZ', symObjAddr: 0x130, symBinAddr: 0x278C0, symSize: 0x40 }
+  - { offset: 0x13B119, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageV12throwInvalidyyKF', symObjAddr: 0x1F0, symBinAddr: 0x27980, symSize: 0x1A0 }
+  - { offset: 0x13B150, size: 0x8, addend: 0x0, symName: '_$s3w3w14W3WSdkLanguageV2eeoiySbAC_ACtFZ', symObjAddr: 0x3F0, symBinAddr: 0x27B20, symSize: 0x90 }
+  - { offset: 0x13B722, size: 0x8, addend: 0x0, symName: '_$sSaySSGSayxGSKsWl', symObjAddr: 0x2290, symBinAddr: 0x29E00, symSize: 0x40 }
+  - { offset: 0x13B736, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameAbstract, symObjAddr: 0x22D0, symBinAddr: 0x29E40, symSize: 0x40 }
+  - { offset: 0x13B74A, size: 0x8, addend: 0x0, symName: '_$sSo10W3wCountryCMa', symObjAddr: 0x2330, symBinAddr: 0x29E80, symSize: 0x30 }
+  - { offset: 0x13B75E, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwxx', symObjAddr: 0x23D0, symBinAddr: 0x29EC0, symSize: 0x20 }
+  - { offset: 0x13B772, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwca', symObjAddr: 0x2440, symBinAddr: 0x29F20, symSize: 0x50 }
+  - { offset: 0x13B786, size: 0x8, addend: 0x0, symName: ___swift_memcpy17_8, symObjAddr: 0x2490, symBinAddr: 0x29F70, symSize: 0x20 }
+  - { offset: 0x13B79A, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwta', symObjAddr: 0x24B0, symBinAddr: 0x29F90, symSize: 0x40 }
+  - { offset: 0x13B7AE, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwet', symObjAddr: 0x24F0, symBinAddr: 0x29FD0, symSize: 0x50 }
+  - { offset: 0x13B7C2, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwst', symObjAddr: 0x2540, symBinAddr: 0x2A020, symSize: 0x50 }
+  - { offset: 0x13B7D6, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwug', symObjAddr: 0x2590, symBinAddr: 0x2A070, symSize: 0x10 }
+  - { offset: 0x13B7EA, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOwui', symObjAddr: 0x25B0, symBinAddr: 0x2A080, symSize: 0x10 }
+  - { offset: 0x13B7FE, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionOMa', symObjAddr: 0x25C0, symBinAddr: 0x2A090, symSize: 0xA }
+  - { offset: 0x13BAFF, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO06asObjcD0So014W3wAutosuggestD0CSgyKF', symObjAddr: 0x0, symBinAddr: 0x27C30, symSize: 0x470 }
+  - { offset: 0x13BE6C, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO4clip2toAcA0bC7CountryV_tFZ', symObjAddr: 0x470, symBinAddr: 0x280A0, symSize: 0x20 }
+  - { offset: 0x13BEA1, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO4clip2toAcA0bC9CountriesV_tFZ', symObjAddr: 0x490, symBinAddr: 0x280C0, symSize: 0x20 }
+  - { offset: 0x13BED6, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO4clip2toAcA0bC7PolygonV_tFZ', symObjAddr: 0x4B0, symBinAddr: 0x280E0, symSize: 0x20 }
+  - { offset: 0x13BF0B, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO4clip2toAcA0bC6CircleV_tFZ', symObjAddr: 0x4D0, symBinAddr: 0x28100, symSize: 0x20 }
+  - { offset: 0x13BF40, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO4clip2toAcA0bC3BoxV_tFZ', symObjAddr: 0x4F0, symBinAddr: 0x28120, symSize: 0x20 }
+  - { offset: 0x13BFA2, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO8languageyACSSKFZ', symObjAddr: 0x510, symBinAddr: 0x28140, symSize: 0xA0 }
+  - { offset: 0x13C030, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO4clip11countryCodeACSS_tKFZ', symObjAddr: 0x5B0, symBinAddr: 0x281E0, symSize: 0x70 }
+  - { offset: 0x13C087, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO3keySSyF', symObjAddr: 0x620, symBinAddr: 0x28250, symSize: 0x140 }
+  - { offset: 0x13C0BB, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO11descriptionSSvg', symObjAddr: 0x760, symBinAddr: 0x28390, symSize: 0x1E0 }
+  - { offset: 0x13C216, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO8asStringSSyF', symObjAddr: 0x940, symBinAddr: 0x28570, symSize: 0x910 }
+  - { offset: 0x13C6D9, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO13asStringArraySaySSGyF', symObjAddr: 0x1250, symBinAddr: 0x28E80, symSize: 0xEA0 }
+  - { offset: 0x13D227, size: 0x8, addend: 0x0, symName: '_$s3w3w12W3WSdkOptionO10asLanguageAA0bcF0VSgyF', symObjAddr: 0x20F0, symBinAddr: 0x29D20, symSize: 0x30 }
+  - { offset: 0x13D24C, size: 0x8, addend: 0x0, symName: '_$sSo23W3wAutosuggestInputTypeC4typeABSS_tKcfcTO', symObjAddr: 0x2120, symBinAddr: 0x29D50, symSize: 0xB0 }
+...

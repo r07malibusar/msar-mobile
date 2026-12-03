@@ -4,7 +4,6 @@ import colors from '@styles/colors';
 import { elements } from '@styles/elements';
 import { getConditionalTimeString } from '@utility/dateHelper';
 import { router, useFocusEffect } from 'expo-router';
-import React from 'react';
 import { BackHandler, Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 interface HeaderProps {

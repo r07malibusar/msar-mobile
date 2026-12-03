@@ -1,3 +1,4 @@
+import type { QueryKey } from '@tanstack/react-query';
 import type { accessCode } from '@/types/accessCode';
 import type { callout } from '@/types/callout';
 import type { event } from '@/types/event';
@@ -212,8 +213,8 @@ export function useEventRemoveMutation() {
 // Combination hook needed for shared component.
 export function useChatOrCalloutLogMutation(idInt?: number) {
   const { api } = useAuth();
-  let mutationFn;
-  let queryKey;
+  let mutationFn: (message: string, key: string) => Promise<any>;
+  let queryKey: QueryKey;
   if (idInt) { // CalloutLog
     mutationFn = (message: string, key: string) => api.apiPostCalloutLog(idInt, message, key);
     queryKey = ['calloutLog', idInt];
@@ -231,7 +232,10 @@ export function useChatLogMutation() {
   return useChatOrCalloutLogMutation(undefined);
 }
 
-export function useLogMutation(mutationFn, queryKey) {
+export function useLogMutation(
+  mutationFn: (message: string, key: string) => Promise<any>,
+  queryKey: QueryKey,
+) {
   const queryClient = useQueryClient();
   const { username } = useAuth();
 
@@ -267,7 +271,7 @@ export function useLogMutation(mutationFn, queryKey) {
   };
 
   return useMutation({
-    mutationFn: async (variables: LogVariables) => mutationFn(variables.message),
+    mutationFn: async (variables: LogVariables) => mutationFn(variables.message, variables.key),
 
     onMutate: async (variables) => {
       // Cancel current queries for the message list
@@ -285,6 +289,7 @@ export function useLogMutation(mutationFn, queryKey) {
       // Create optimistic message
       const optimistic = {
         id,
+        key: variables.key,
         type: logType.MESSAGE,
         member: { username },
         message: variables.message,

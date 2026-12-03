@@ -3,7 +3,7 @@ import { playNotificationSound } from '@modules/notification-sound-player';
 import notifee, { EventType } from '@notifee/react-native';
 import messaging from '@react-native-firebase/messaging';
 import * as Sentry from '@sentry/react-native';
-import { getCriticalAlertsVolume, getCriticalForChannel, getIsSnoozing, getSoundForChannel, getSoundOverride, storeBadgeCount, storeCriticalAlertsVolume, storeCriticalForChannel, storeSoundForChannel } from '@storage/mmkv';
+import { getCriticalAlertsVolume, getCriticalForChannel, getHandledIosMessageIds, getIsSnoozing, getSoundForChannel, getSoundOverride, storeBadgeCount, storeCriticalAlertsVolume, storeCriticalForChannel, storeHandledIosMessageIds, storeSoundForChannel } from '@storage/mmkv';
 import msarEventEmitter from '@utility/msarEventEmitter';
 import { queryClient } from '@utility/reactQuery';
 import { Asset } from 'expo-asset';
@@ -16,7 +16,14 @@ import { Api } from '@/remote/api';
 import { prefetchCalloutListQuery, prefetchCalloutLogQuery, prefetchCalloutQuery, prefetchChatLogQuery } from '@/remote/query';
 import { getCredentials, getServer } from '@/storage/storage';
 import { activeTabStatusQuery } from '@/types/calloutSummary';
+import { createIosNotificationDeduplicator, extractRemoteMessageId } from './iosNotificationDedup';
 import { updatePushToken } from './pushNotificationToken';
+
+const iosNotificationDedup = createIosNotificationDeduplicator({
+  getStoredIds: getHandledIosMessageIds,
+  setStoredIds: storeHandledIosMessageIds,
+  getDisplayedNotifications: () => notifee.getDisplayedNotifications(),
+});
 
 const NO_NOTIFICATION = 'none';
 const SILENT = 'silent2'; // 'silent' was already used with default sound.
@@ -24,21 +31,47 @@ const SILENT = 'silent2'; // 'silent' was already used with default sound.
 const availableChannels = [
   /* eslint-disable ts/no-require-imports */
   { label: 'System Default', value: 'default', asset: require('assets/sounds/yucatan_6_times.mp3') },
+  { label: 'Achievement', value: 'achievement', asset: require('assets/sounds/achievement.mp3') },
+  { label: 'Aggressive', value: 'aggressive', asset: require('assets/sounds/aggressive.mp3') },
+  { label: 'Aircraft Cabin', value: 'aircraft_cabin', asset: require('assets/sounds/aircraft_cabin.mp3') },
+  { label: 'Alert Fade', value: 'alert_fade', asset: require('assets/sounds/alert_fade.mp3') },
+  { label: 'Bellhop', value: 'bellhop', asset: require('assets/sounds/bellhop.mp3') },
+  { label: 'Bike Bell', value: 'bike_bell', asset: require('assets/sounds/bike_bell.mp3') },
+  { label: 'Children', value: 'children', asset: require('assets/sounds/children.mp3') },
+  { label: 'Chill Logo', value: 'chill_logo', asset: require('assets/sounds/chill_logo.mp3') },
+  { label: 'Chime Steps', value: 'chime_steps', asset: require('assets/sounds/chime_steps.mp3') },
+  { label: 'Dark Drone', value: 'dark_drone', asset: require('assets/sounds/dark_drone.mp3') },
+  { label: 'Ding Through', value: 'ding_through', asset: require('assets/sounds/ding_through.mp3') },
   { label: 'Distortion - Short', value: 'distortion_1_time', asset: require('assets/sounds/distortion_1_time.mp3') },
   { label: 'Distortion - Long', value: 'distortion_3_times', asset: require('assets/sounds/distortion_3_times.mp3') },
+  { label: 'Double Message', value: 'double_message', asset: require('assets/sounds/double_message.mp3') },
+  { label: 'Emotional Classic', value: 'emotional_classic', asset: require('assets/sounds/emotional_classic.mp3') },
+  { label: 'Grasso Wolf', value: 'grasso_wolf', asset: require('assets/sounds/grasso_wolf.mp3') },
+  { label: 'Level Up', value: 'level_up', asset: require('assets/sounds/level_up.mp3') },
   { label: 'MDC new call', value: 'mdc_new_call', asset: require('assets/sounds/mdc_new_call.mp3') },
-  { label: 'Rising 1 beep', value: 'beeprising', asset: require('assets/sounds/beeprising.mp3') },
-  { label: 'Rising 4 beeps', value: 'uprising', asset: require('assets/sounds/uprising.mp3') },
+  { label: 'Modern Ring', value: 'modern_ring', asset: require('assets/sounds/modern_ring.mp3') },
+  { label: 'Native American', value: 'native_american', asset: require('assets/sounds/native_american.mp3') },
+  { label: 'Pop', value: 'pop', asset: require('assets/sounds/pop.mp3') },
   { label: 'Radio - Short', value: 'radio_1_time', asset: require('assets/sounds/radio_1_time.mp3') },
   { label: 'Radio - Long', value: 'radio_4_times', asset: require('assets/sounds/radio_4_times.mp3') },
+  { label: 'Rising 1 beep', value: 'beeprising', asset: require('assets/sounds/beeprising.mp3') },
+  { label: 'Rising 4 beeps', value: 'uprising', asset: require('assets/sounds/uprising.mp3') },
+  { label: 'Rooster', value: 'rooster', asset: require('assets/sounds/rooster.mp3') },
   { label: 'Serene multi-ding', value: 'serene_multi_ding', asset: require('assets/sounds/serene_multi_ding.mp3') },
   { label: 'Ships bells', value: 'ships_bells', asset: require('assets/sounds/ships_bells.mp3') },
   { label: 'Simple ding', value: 'simple_ding', asset: require('assets/sounds/simple_ding.mp3') },
+  { label: 'Success', value: 'success', asset: require('assets/sounds/success.mp3') },
+  { label: 'Sunrise', value: 'sunrise', asset: require('assets/sounds/sunrise.mp3') },
   { label: 'Sweet - Short', value: 'sweet_1_time', asset: require('assets/sounds/sweet_1_time.mp3') },
   { label: 'Sweet - Long', value: 'sweet_6_times', asset: require('assets/sounds/sweet_6_times.mp3') },
   { label: 'Trumpets - Short', value: 'trumpets_1_time', asset: require('assets/sounds/trumpets_1_time.mp3') },
   { label: 'Trumpets - Long', value: 'trumpets_4_times', asset: require('assets/sounds/trumpets_4_times.mp3') },
+  { label: 'Ultralight', value: 'ultralight', asset: require('assets/sounds/ultralight.mp3') },
+  { label: 'Universal New', value: 'universal_new', asset: require('assets/sounds/universal_new.mp3') },
+  { label: 'Universal Up', value: 'universal_up', asset: require('assets/sounds/universal_up.mp3') },
+  { label: 'Whoopsie', value: 'whoopsie', asset: require('assets/sounds/whoopsie.mp3') },
   { label: 'Wooden drum', value: 'wooden_drum', asset: require('assets/sounds/wooden_drum.mp3') },
+  { label: 'Yeehaw', value: 'yeehaw', asset: require('assets/sounds/yeehaw.mp3') },
   { label: 'Yucatan - Short', value: 'yucatan_1_time', asset: require('assets/sounds/yucatan_1_time.mp3') },
   { label: 'Yucatan - Long', value: 'yucatan_6_times', asset: require('assets/sounds/yucatan_6_times.mp3') },
   /* eslint-enable ts/no-require-imports */
@@ -350,6 +383,9 @@ export function setupPushNotificationsBackground() {
       if (Platform.OS !== 'ios') { // iOS handled in Notification Service Extenstion
         displayNotification(remoteMessage);
       }
+      else {
+        iosNotificationDedup.markHandled(remoteMessage.messageId);
+      }
 
       const creds = await getCredentials();
       const server = await getServer();
@@ -369,6 +405,9 @@ async function doInitialRedirect() {
   const initialNotification = await notifee.getInitialNotification();
 
   if (initialNotification) {
+    if (Platform.OS === 'ios') {
+      iosNotificationDedup.markHandled(extractRemoteMessageId(initialNotification.notification));
+    }
     console.log('Notification caused application to open', initialNotification.notification);
     console.log('Press action used to open the app', initialNotification.pressAction);
     doRedirect(initialNotification.notification);
@@ -391,9 +430,17 @@ export function usePushNotificationsOuter() {
 
   useEffect(() => {
     console.log('usePushNotifications useEffect');
-    function clearBadgeCount() {
+    async function clearBadgeCount() {
       if (Platform.OS === 'ios') {
-        notifee.setBadgeCount(0).then(() => console.log('Badge count removed'));
+        // Snapshot already-delivered remote notifications before clearing the badge,
+        // since zeroing the badge can clear Notification Center on iOS.
+        await iosNotificationDedup.recordDisplayedRemoteNotifications();
+        notifee.setBadgeCount(0)
+          .then(() => console.log('Badge count removed'))
+          .catch((error) => {
+            console.log('Failed to clear badge count:', error);
+            Sentry.captureException(error);
+          });
         storeBadgeCount(0); // Shared state with NSE.
       }
     }
@@ -405,10 +452,22 @@ export function usePushNotificationsOuter() {
       }
     }
 
+    if (Platform.OS === 'ios') {
+      if (AppState.currentState === 'active') {
+        clearBadgeCount();
+      }
+      else {
+        iosNotificationDedup.recordDisplayedRemoteNotifications();
+      }
+    }
+
     let onNotificationOpenedAppUnsubscribe = () => {};
     try {
       onNotificationOpenedAppUnsubscribe = messaging().onNotificationOpenedApp(async (remoteMessage) => {
         console.log('onNotificationOpenedApp', remoteMessage);
+        if (Platform.OS === 'ios') {
+          iosNotificationDedup.markHandled(remoteMessage.messageId);
+        }
         doRedirect(remoteMessage);
       });
     }
@@ -460,8 +519,29 @@ export function usePushNotificationsInner() {
       onMessageUnsubscribe = messaging().onMessage(
         async (remoteMessage) => {
           console.log('onMessage', remoteMessage);
-          // Display for iOS too: NSE does not run for foreground notifications.
-          displayNotification(remoteMessage);
+          // Display for iOS foreground messages (where RNFB suppresses the native banner),
+          // but skip messages that iOS/NSE already delivered prior to opening the app.
+          if (Platform.OS === 'ios') {
+            const shouldDisplay = await iosNotificationDedup.shouldDisplayForegroundMessage(remoteMessage.messageId);
+            // NSE also runs for foreground pushes and increments badgeCount in shared MMKV.
+            // Reset it while active (after checking Notification Center, before displaying).
+            if (AppState.currentState === 'active') {
+              storeBadgeCount(0);
+              notifee.setBadgeCount(0).catch((error) => {
+                console.log('Failed to clear badge count:', error);
+                Sentry.captureException(error);
+              });
+            }
+            if (shouldDisplay) {
+              displayNotification(remoteMessage);
+            }
+            else {
+              console.log('Skipping duplicate iOS notification:', remoteMessage.messageId);
+            }
+          }
+          else {
+            displayNotification(remoteMessage);
+          }
           prefetch(api, remoteMessage);
         },
       );

@@ -5,6 +5,7 @@ import { stringToLogType } from '@/types/enums';
 
 export interface logEntry {
   id: string; // numeric if from server, otherwise 'temp_*'
+  key?: string;
   type: logType;
   event: number;
   member: user;
@@ -18,6 +19,7 @@ export interface logEntry {
 export function logEntryFromRespsonse(data: any): logEntry {
   return {
     id: data.id?.toString(),
+    key: data.key,
     type: stringToLogType(data.type),
     event: data.event,
     member: data.member,

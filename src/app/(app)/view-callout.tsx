@@ -15,7 +15,7 @@ import msarEventEmitter from '@utility/msarEventEmitter';
 import CalloutFileTab from 'components/callouts/CalloutFileTab';
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { ScrollView, StatusBar, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Platform, ScrollView, StatusBar, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import Toast from 'react-native-root-toast';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import KeyboardAvoidingCustomView from '@/components/KeyboardAvoidingCustomView';
@@ -117,8 +117,18 @@ function Page() {
   };
 
   useEffect(() => {
-    StatusBar.setBarStyle('light-content');
-  }, []);
+    if (Platform.OS === 'ios') {
+      StatusBar.setBarStyle('light-content');
+    }
+    else if (Platform.OS === 'android') {
+      (StatusBar as any).setBackgroundColor(headerBackground);
+    }
+    return () => {
+      if (Platform.OS === 'android') {
+        (StatusBar as any).setBackgroundColor(colors.primaryBg);
+      }
+    };
+  }, [headerBackground]);
 
   useEffect(() => {
     msarEventEmitter.on('refreshCallout', refreshReceived);

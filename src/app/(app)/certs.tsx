@@ -1,4 +1,3 @@
-import type { ComponentRef } from 'react';
 import type { display_cert, member_cert_summary_ext } from '@/types/cert';
 import type { user_detail } from '@/types/user';
 import type { LabelValue } from '@/utility/reactForm';
@@ -6,7 +5,7 @@ import Header from '@components/Header';
 import colors, { textColorForBackground } from '@styles/colors';
 import { useQueryClient } from '@tanstack/react-query';
 import _ from 'lodash';
-import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import UserModal from '@/components/modals/UserModal';
@@ -34,7 +33,7 @@ function Page() {
   const allColumns = useMemo(() => certColumns ? fixedColumns.concat(certColumns) : fixedColumns, [certColumns, fixedColumns]);
   const minColumnWidth = 15;
   const [columnWidths, setColumnWidths] = useState(() => allColumns.map(_ => minColumnWidth));
-  const cellRefs = useRef<(ComponentRef<typeof Text> | ComponentRef<typeof View>)[][]>([]);
+  const cellRefs = useRef<(Text | View)[][]>([]);
 
   const unsortedData: member_cert_summary_ext[] = [];
   certQuery.data?.forEach((item) => {
@@ -105,7 +104,7 @@ function Page() {
       for (let columnIndex = 0; columnIndex < row.length; columnIndex++) {
         const cell = row[columnIndex];
         if (cell) {
-          cell.measureInWindow((_x, _y, width, _height) => {
+          (cell as any).measureInWindow((_x: number, _y: number, width: number, _height: number) => {
             if (width > widths[columnIndex]) {
               console.log(columnIndex, widths[columnIndex], width);
               widths[columnIndex] = width;
@@ -121,7 +120,7 @@ function Page() {
     }
   }, [allColumns, columnWidths, setColumnWidths]);
 
-  const updateRef = (el: ComponentRef<typeof Text> | ComponentRef<typeof View> | null, rowIndex, columnIndex) => {
+  const updateRef = (el: any, rowIndex: any, columnIndex: any) => {
     if (!cellRefs.current[rowIndex]) {
       cellRefs.current[rowIndex] = [];
     }
@@ -228,7 +227,7 @@ function Page() {
           <FlatList
             contentContainerStyle={{ paddingBottom: 100 }}
             data={tableData}
-            keyExtractor={item => item.id.toString()}
+            keyExtractor={item => String(item.id)}
             ListHeaderComponent={renderTableHeader(allColumns)}
             stickyHeaderIndices={[0]}
             renderItem={renderRow}

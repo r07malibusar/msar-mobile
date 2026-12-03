@@ -1,0 +1,291 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.0.3 effective-5.10 (swiftlang-6.0.3.1.10 clang-1600.0.30.1)
+// swift-module-flags: -target arm64-apple-watchos4.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name w3w
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+import CoreLocation
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import w3w
+public enum W3WSdkModule {
+  case swiftInterface
+  case engine
+  case data
+  public static func == (a: w3w.W3WSdkModule, b: w3w.W3WSdkModule) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public class What3Words {
+  public init(path: Swift.String? = nil, options: w3w.W3WEngineOptions = W3WEngineOptions().engineType(.server)) throws
+  @available(*, deprecated, message: "Use init(path:options) instead")
+  public init(dataPath: Swift.String? = nil, engineType: w3w.W3WEngineType = .server) throws
+  @available(*, deprecated, message: "Instantiate using What3Words(path:engineType), instead of making the ObjC W3wEngine and passing it in here")
+  public init(engine: w3w.W3wEngine)
+  public func convertToCoordinates(words: Swift.String) throws -> CoreLocation.CLLocationCoordinate2D?
+  public func convertTo3wa(coordinates: CoreLocation.CLLocationCoordinate2D, language: w3w.W3WSdkLanguage) throws -> Swift.String?
+  @available(*, deprecated, message: "Use convertTo3wa(coordinates: CLLocationCoordinate2D, language: W3WSdkLanguage) instead")
+  public func convertTo3wa(coordinates: CoreLocation.CLLocationCoordinate2D, language: Swift.String) throws -> Swift.String?
+  public func autosuggest(text: Swift.String, options: [w3w.W3WSdkOption]? = nil) throws -> [w3w.W3WSdkSuggestion]
+  public func autosuggest(text: Swift.String, options: w3w.W3WSdkOptions?) throws -> [w3w.W3WSdkSuggestion]
+  public func autosuggest(text: Swift.String, options: w3w.W3WSdkOption...) throws -> [w3w.W3WSdkSuggestion]
+  public func version(module: w3w.W3WSdkModule = .swiftInterface) -> Swift.String
+  @available(*, deprecated, message: "Use version(module: .data) instead")
+  public func dataVersion() -> Swift.String
+  public func gridSection(south: Swift.Double, west: Swift.Double, north: Swift.Double, east: Swift.Double) throws -> [w3w.W3WSdkLine]?
+  public func gridSection(southWest: CoreLocation.CLLocationCoordinate2D, northEast: CoreLocation.CLLocationCoordinate2D) throws -> [w3w.W3WSdkLine]?
+  public func gridSection(bounds: w3w.W3WSdkBox) throws -> [w3w.W3WSdkLine]?
+  public func availableLanguages() -> [w3w.W3WSdkLanguage]
+  public func availableLanguages(voiceSupport: Swift.Bool) -> [w3w.W3WSdkLanguage]
+  public func convertToSquare(words: Swift.String) throws -> w3w.W3WSdkSquare?
+  public func convertToSquare(coordinates: CoreLocation.CLLocationCoordinate2D, language: w3w.W3WSdkLanguage) throws -> w3w.W3WSdkSquare?
+  @available(*, deprecated, message: "Use convertToSquare(coordinates: CLLocationCoordinate2D, language: W3WSdkLanguage) instead")
+  public func convertToSquare(coordinates: CoreLocation.CLLocationCoordinate2D, language: Swift.String) throws -> w3w.W3WSdkSquare?
+  public func extract3was(text: Swift.String) -> [Swift.String]
+  @objc deinit
+}
+public struct W3WEngineType : Swift.Equatable {
+  public static let device: w3w.W3WEngineType
+  public static let server: w3w.W3WEngineType
+  public static func getAvailable() -> [w3w.W3WEngineType]
+  public init(engineType: w3w.W3wEngineType = W3wEngineType.device())
+  public init(engineType: Swift.String) throws
+  public static func == (lhs: w3w.W3WEngineType, rhs: w3w.W3WEngineType) -> Swift.Bool
+}
+public enum W3WSdkError : Swift.Error, Swift.CustomStringConvertible, Swift.Equatable {
+  case coreError(message: Swift.String)
+  case unknown
+  public static func == (lhs: w3w.W3WSdkError, rhs: w3w.W3WSdkError) -> Swift.Bool
+  public var description: Swift.String {
+    get
+  }
+}
+public struct W3WSdkCircle {
+  public var center: CoreLocation.CLLocationCoordinate2D {
+    get
+  }
+  public var radius: w3w.W3WSdkDistance {
+    get
+  }
+  public init(center: CoreLocation.CLLocationCoordinate2D, radius: w3w.W3WSdkDistance) throws
+  public init(center: CoreLocation.CLLocationCoordinate2D, radiusMeters: Swift.Double) throws
+}
+public struct W3WSdkPolygon {
+  public var points: [CoreLocation.CLLocationCoordinate2D] {
+    get
+  }
+  public init(points: [CoreLocation.CLLocationCoordinate2D] = [CLLocationCoordinate2D]()) throws
+}
+public struct W3WSdkLine {
+  public var start: CoreLocation.CLLocationCoordinate2D {
+    get
+  }
+  public var end: CoreLocation.CLLocationCoordinate2D {
+    get
+  }
+  public init(start: CoreLocation.CLLocationCoordinate2D, end: CoreLocation.CLLocationCoordinate2D) throws
+  public init(objc: w3w.W3wGridLine)
+}
+public struct W3WSdkSuggestion : Swift.Hashable {
+  public var words: Swift.String? {
+    get
+  }
+  public var country: w3w.W3WSdkCountry? {
+    get
+  }
+  public var nearestPlace: Swift.String? {
+    get
+  }
+  public var distanceToFocus: w3w.W3WSdkDistance? {
+    get
+  }
+  public var language: w3w.W3WSdkLanguage? {
+    get
+  }
+  public func hash(into hasher: inout Swift.Hasher)
+  public static func == (a: w3w.W3WSdkSuggestion, b: w3w.W3WSdkSuggestion) -> Swift.Bool
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum W3WSdkInputType {
+  case text
+  case voconHybrid
+  case nmdpAsr
+  case genericVoice
+  case speechmatics
+  case mihup
+  case mawdoo3
+  case ocrSdk
+  case vinBigData
+  case other(Swift.String)
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public struct W3WSdkDistance : Swift.Hashable {
+  public var meters: Swift.Double {
+    get
+    set
+  }
+  public init(objc: w3w.W3wDistance)
+  public init(meters: Swift.Double)
+  public init(kilometers: Swift.Double)
+  public init(miles: Swift.Double)
+  public init(feet: Swift.Double)
+  public init(nauticalMiles: Swift.Double)
+  public init(yards: Swift.Double)
+  public init(furlongs: Swift.Double)
+  public init(inches: Swift.Double)
+  public init(floatLiteral value: Swift.Float)
+  public var miles: Swift.Double {
+    get
+  }
+  public var feet: Swift.Double {
+    get
+  }
+  public var kilometers: Swift.Double {
+    get
+  }
+  public var nauticalMiles: Swift.Double {
+    get
+  }
+  public var yards: Swift.Double {
+    get
+  }
+  public var furlongs: Swift.Double {
+    get
+  }
+  public var inches: Swift.Double {
+    get
+  }
+  public static let zero: Swift.Double
+  public static let circumference: Swift.Double
+  public func hash(into hasher: inout Swift.Hasher)
+  public static func == (a: w3w.W3WSdkDistance, b: w3w.W3WSdkDistance) -> Swift.Bool
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public class W3WEngineOptions {
+  public var options: [w3w.W3WEngineOption]
+  public init()
+  public func engineType(_ engineType: w3w.W3WEngineType) -> w3w.W3WEngineOptions
+  public func cacheSize(megabytes: Swift.Int) -> w3w.W3WEngineOptions
+  public static func engineType(_ engineType: w3w.W3WEngineType) -> w3w.W3WEngineOptions
+  public static func cacheSize(megabytes: Swift.Int) -> w3w.W3WEngineOptions
+  @objc deinit
+}
+public enum W3WEngineOption {
+  case engineType(w3w.W3WEngineType)
+  case cacheSize(Swift.Int)
+}
+public struct W3WSdkSquare {
+  public var words: Swift.String?
+  public var country: w3w.W3WSdkCountry?
+  public var nearestPlace: Swift.String?
+  public var distanceToFocus: w3w.W3WSdkDistance?
+  public var language: w3w.W3WSdkLanguage?
+  public var coordinates: CoreLocation.CLLocationCoordinate2D?
+  public var bounds: w3w.W3WSdkBox?
+  public init(words: Swift.String? = nil, country: w3w.W3WSdkCountry? = nil, nearestPlace: Swift.String? = nil, distanceToFocus: w3w.W3WSdkDistance? = nil, language: w3w.W3WSdkLanguage? = nil, coordinates: CoreLocation.CLLocationCoordinate2D? = nil, southWestBounds: CoreLocation.CLLocationCoordinate2D? = nil, northEastBounds: CoreLocation.CLLocationCoordinate2D? = nil)
+  public init(words: Swift.String? = nil, country: w3w.W3WSdkCountry? = nil, nearestPlace: Swift.String? = nil, distanceToFocus: w3w.W3WSdkDistance? = nil, language: w3w.W3WSdkLanguage? = nil, coordinates: CoreLocation.CLLocationCoordinate2D? = nil, bounds: w3w.W3WSdkBox? = nil)
+}
+public class W3WSdkOptions {
+  public var options: [w3w.W3WSdkOption]
+  public init()
+  public func numberOfResults(_ numberOfResults: Swift.Int) -> w3w.W3WSdkOptions
+  public func inputType(_ inputType: w3w.W3WSdkInputType) -> w3w.W3WSdkOptions
+  public func language(_ language: w3w.W3WSdkLanguage) -> w3w.W3WSdkOptions
+  public func preferLand(_ preferLand: Swift.Bool) -> w3w.W3WSdkOptions
+  public func focus(_ focus: CoreLocation.CLLocationCoordinate2D) -> w3w.W3WSdkOptions
+  public func numberFocusResults(_ numberFocusResults: Swift.Int) -> w3w.W3WSdkOptions
+  public func clip(to country: w3w.W3WSdkCountry) -> w3w.W3WSdkOptions
+  public func clip(to countries: w3w.W3WSdkCountries) -> w3w.W3WSdkOptions
+  public func clip(to polygon: w3w.W3WSdkPolygon) -> w3w.W3WSdkOptions
+  public func clip(to circle: w3w.W3WSdkCircle) -> w3w.W3WSdkOptions
+  public func clip(to box: w3w.W3WSdkBox) -> w3w.W3WSdkOptions
+  public func language(_ code: Swift.String) throws -> w3w.W3WSdkOptions
+  public func clip(countryCode: Swift.String) throws -> w3w.W3WSdkOptions
+  @objc deinit
+}
+@available(*, deprecated, renamed: "W3WSdkBox")
+public typealias W3WSdkBoundingBox = w3w.W3WSdkBox
+public struct W3WSdkBox {
+  public var southWest: CoreLocation.CLLocationCoordinate2D {
+    get
+  }
+  public var northEast: CoreLocation.CLLocationCoordinate2D {
+    get
+  }
+  public init(southWest: CoreLocation.CLLocationCoordinate2D, northEast: CoreLocation.CLLocationCoordinate2D) throws
+  public init(objc: w3w.W3wBoundingBox)
+}
+public typealias W3WSdkSuggestionsResponse = ((_ result: [w3w.W3WSdkSuggestion]?, _ error: w3w.W3WSdkError?) -> Swift.Void)
+public struct W3WSdkCountry : Swift.Hashable {
+  public var code: Swift.String {
+    get
+  }
+  public init(code: Swift.String) throws
+  public func hash(into hasher: inout Swift.Hasher)
+  public static func == (a: w3w.W3WSdkCountry, b: w3w.W3WSdkCountry) -> Swift.Bool
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct W3WSdkCountries : Swift.Hashable {
+  public init(countries: [w3w.W3WSdkCountry]) throws
+  public func asArray() -> [w3w.W3WSdkCountry]
+  public func hash(into hasher: inout Swift.Hasher)
+  public static func == (a: w3w.W3WSdkCountries, b: w3w.W3WSdkCountries) -> Swift.Bool
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct W3WSdkLanguage : Swift.Hashable {
+  public static let english: w3w.W3WSdkLanguage
+  public var locale: Swift.String {
+    get
+  }
+  public var code: Swift.String {
+    get
+  }
+  public init(_ locale: Swift.String) throws
+  public func hash(into hasher: inout Swift.Hasher)
+  public static func == (a: w3w.W3WSdkLanguage, b: w3w.W3WSdkLanguage) -> Swift.Bool
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum W3WSdkOption {
+  case language(w3w.W3WSdkLanguage)
+  case numberOfResults(Swift.Int)
+  case focus(CoreLocation.CLLocationCoordinate2D)
+  case numberFocusResults(Swift.Int)
+  case inputType(w3w.W3WSdkInputType)
+  case clipToCountry(w3w.W3WSdkCountry)
+  case clipToCountries(w3w.W3WSdkCountries)
+  case preferLand(Swift.Bool)
+  case clipToCircle(w3w.W3WSdkCircle)
+  case clipToBox(w3w.W3WSdkBox)
+  case clipToPolygon(w3w.W3WSdkPolygon)
+  public static func clip(to: w3w.W3WSdkCountry) -> w3w.W3WSdkOption
+  public static func clip(to: w3w.W3WSdkCountries) -> w3w.W3WSdkOption
+  public static func clip(to: w3w.W3WSdkCircle) -> w3w.W3WSdkOption
+  public static func clip(to: w3w.W3WSdkBox) -> w3w.W3WSdkOption
+  public static func clip(to: w3w.W3WSdkPolygon) -> w3w.W3WSdkOption
+  public static func language(_ code: Swift.String) throws -> w3w.W3WSdkOption
+  public static func clip(countryCode: Swift.String) throws -> w3w.W3WSdkOption
+  public func key() -> Swift.String
+  public var description: Swift.String {
+    get
+  }
+  public func asString() -> Swift.String
+  public func asStringArray() -> [Swift.String]
+  public func asLanguage() -> w3w.W3WSdkLanguage?
+}
+extension w3w.W3WSdkModule : Swift.Equatable {}
+extension w3w.W3WSdkModule : Swift.Hashable {}

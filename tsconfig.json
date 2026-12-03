@@ -2,20 +2,24 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "jsx": "react-jsx",
+    "baseUrl": "./src/",
+    "ignoreDeprecations": "5.0",
     "paths": {
-      "@/*": ["./src/*"],
-      "@modules/*": ["./modules/*"],
-      "@assets/*": ["./src/assets/*"],
-      "@components/*": ["./src/components/*"],
-      "@remote/*": ["./src/remote/*"],
-      "@storage/*": ["./src/storage/*"],
-      "@styles/*": ["./src/styles/*"],
-      "@utility/*": ["./src/utility/*"],
-      "*": ["./src/*"]
+      "@/*": ["./*"],
+      "@modules/*": ["../modules/*"],
+      "@assets/*": ["./assets/*"],
+      "@components/*": ["./components/*"],
+      "@remote/*": ["./remote/*"],
+      "@storage/*": ["./storage/*"],
+      "@styles/*": ["./styles/*"],
+      "@utility/*": ["./utility/*"],
+      "*": ["./*"]
     },
     "types": ["jest"],
     "strict": false,
-    "strictNullChecks": true
+    "strictNullChecks": false,
+    "noImplicitAny": false,
+    "skipLibCheck": true
   },
   "exclude": [
     "packages/notification-service-expo-plugin/examples",

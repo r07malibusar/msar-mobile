@@ -1,4 +1,4 @@
-import React from 'react';
+import type React from 'react';
 import { KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
 
 interface KeyboardAvoidingCustomViewProps {

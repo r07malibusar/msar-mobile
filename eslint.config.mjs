@@ -11,6 +11,8 @@ export default antfu({
   },
   ignores: [
     'packages/',
+    'modules/',
+    'w3w/',
   ],
 }, {
   rules: {
